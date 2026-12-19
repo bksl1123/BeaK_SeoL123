@@ -8,6 +8,8 @@
 const SITE_DATA = {
   owner: {
     name: "BEAK SEOL",
+    profileImage: "assets/images/profile.png",
+    introImage: "assets/images/intro-character.png",
     introTitle: "안녕하세요, 백설입니다.",
     intro: "캐릭터를 만들고, 프롬프트를 쌓고, 마음에 드는 이미지와 아이디어를 기록합니다. 정리되지 않은 취향까지도 이곳에서는 전부 아카이브의 일부!",
     likes: ["캐릭터 만들기", "예쁜 이미지", "키치한 디자인", "파란색"],
