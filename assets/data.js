@@ -15,10 +15,10 @@ const SITE_DATA = {
     dogName: "강아지 오너캐 이름",
     dogDescription: "메인 오너캐의 성격과 소개를 적어주세요.",
     dogImage: "",
-    xUrl: "https://x.com/your_id",
-    spinUrl: "https://spinspin.net/your_id",
+    xUrl: "https://x.com/BeaK_SeoL123",
+    spinUrl: "https://spin-spin.com/BeaK_SeoL123?v=1797684357157",
     bannerImage: "assets/images/BKSL1.png",
-    bgm: "",
+    bgm: "assets/music/BGM.mp3",
     fortunes: [
       "오늘은 괜히 마음에 드는 걸 골라도 되는 날이에요.",
       "미뤄둔 일을 딱 5분만 해보세요. 의외로 금방 끝날지도요.",
