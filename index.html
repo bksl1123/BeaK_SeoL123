@@ -42,7 +42,9 @@
     </section>
 
     <section class="oneword-dock section-shell" id="message" aria-label="백설의 한마디">
-      <div class="oneword-character"><img src="assets/images/main-character.png" alt="백설 캐릭터" onerror="this.style.display='none'"></div>
+      <div class="oneword-character">
+        <img id="introImage" src="assets/images/main-character.png" alt="백설 캐릭터" onerror="this.style.display='none'">
+      </div>
       <div class="oneword-copy">
         <span class="oneword-label">A LITTLE WORD FROM BEAK SEOL</span>
         <button id="drawFortune" class="speech-bubble" type="button" aria-live="polite">
@@ -59,8 +61,24 @@
     <section class="content-section section-shell" id="profile">
       <div class="section-heading"><div><p class="eyebrow">01 / THE PERSON BEHIND THE SCREEN</p><h2>PROFILE<span>.</span></h2></div><span class="heading-side">A NOTE FROM THE OWNER</span></div>
       <div class="profile-layout">
-        <div class="profile-visual"><div class="profile-visual-inner"><span class="visual-top">白雪 · WINTER ARCHIVE</span><div class="profile-emblem">❄<b>🍎</b></div><span class="visual-bottom">A SMALL PLACE<br>TO KEEP WHAT I LOVE</span></div></div>
-        <div class="profile-text"><p class="profile-overline">HELLO, INTERNET!</p><h3 id="profileTitle">안녕하세요, 백설입니다.</h3><p id="profileIntro" class="body-copy"></p><div class="profile-facts"><div><small>NAME</small><b id="ownerName">BEAK SEOL</b></div><div><small>LIKES</small><b id="ownerLikes">—</b></div><div><small>DISLIKES</small><b id="ownerDislikes">—</b></div></div><div class="social-links"><a id="xLink" href="#" target="_blank" rel="noopener">X / TWITTER ↗</a><a id="spinLink" href="#" target="_blank" rel="noopener">SPINSPIN ↗</a></div></div>
+        <div class="profile-visual">
+          <div class="profile-visual-inner">
+            <span class="visual-top">白雪 · WINTER ARCHIVE</span>
+            <img id="profileImage" class="profile-owner-image" src="assets/images/profile.png" alt="백설 프로필 이미지" onerror="this.style.display='none'">
+            <span class="visual-bottom">A SMALL PLACE<br>TO KEEP WHAT I LOVE</span>
+          </div>
+        </div>
+        <div class="profile-text">
+          <p class="profile-overline">HELLO, INTERNET!</p>
+          <h3 id="profileTitle">안녕하세요, 백설입니다.</h3>
+          <p id="profileIntro" class="body-copy"></p>
+          <div class="profile-facts">
+            <div><small>NAME</small><b id="ownerName">BEAK SEOL</b></div>
+            <div><small>LIKES</small><b id="ownerLikes">—</b></div>
+            <div><small>DISLIKES</small><b id="ownerDislikes">—</b></div>
+          </div>
+          <div class="social-links"><a id="xLink" href="#" target="_blank" rel="noopener">X / TWITTER ↗</a><a id="spinLink" href="#" target="_blank" rel="noopener">SPINSPIN ↗</a></div>
+        </div>
       </div>
     </section>
 
