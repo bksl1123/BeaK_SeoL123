@@ -51,9 +51,15 @@ const SITE_DATA = {
   ],
 
   friends: [
-    {name:"친구 이름 01", note:"친구 소개 한 줄", image:"", url:""},
-    {name:"친구 이름 02", note:"친구 소개 한 줄", image:"", url:""},
-    {name:"친구 이름 03", note:"친구 소개 한 줄", image:"", url:""}
+    {name:"맛탕", note:"⭐", image:"assets/images/백설맛탕1.png", url:"https://t__tang.luv3r.me/"},
+    {name:"월영", note:"⭐", image:"assets/images/백설월영1.png", url:"https://wolyeong-archive.vercel.app/"},
+    {name:"아토카 데린", note:"⭐", image:"assets/images/백설데린1.png", url:"https://atoka_derin_fr0.luv3r.me/"},
+    {name:"누리", note:"⭐", image:"assets/images/백설누리1.png", url:"https://kyypup.luv3r.me/"},
+    {name:"이오", note:"⭐", image:"assets/images/백설이오1.png", url:"https://25-0-eoo.naru.pub/Dawn%20Orchid/"},
+    {name:"뮤", note:"⭐", image:"assets/images/백설뮤1.png", url:"https://mumu1489.luv3r.me/"},
+    {name:"RIEN", note:"⭐", image:"assets/images/백설리엔1.png", url:"https://reinend.vercel.app/"},
+    {name:"CORTISOL", note:"⭐", image:"assets/images/백설티솔1.png", url:"https://c0rt1s0ll.github.io/c0RT1S0ll_/"},
+    {name:"유한", note:"⭐", image:"assets/images/백설유한1.png", url:"https://defined.luv3r.me/"},
   ],
 
   characters: [
