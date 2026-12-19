@@ -1,3 +1,4 @@
+
 /*
   MONO CLUB CONTENT MANAGER
   사이트에 새 캐릭터나 프롬프트를 추가할 때 이 파일만 수정하면 됩니다.
@@ -16,8 +17,8 @@ const SITE_DATA = {
     dogImage: "",
     xUrl: "https://x.com/your_id",
     spinUrl: "https://spinspin.net/your_id",
-    bannerImage: "assets/images/BKSL1.png", // 메인 배너 이미지
-    bgm: "", // BGM 파일을 assets/music/에 넣은 뒤 예: "assets/music/my-song.mp3"
+    bannerImage: "assets/images/BKSL1.png",
+    bgm: "",
     fortunes: [
       "오늘은 괜히 마음에 드는 걸 골라도 되는 날이에요.",
       "미뤄둔 일을 딱 5분만 해보세요. 의외로 금방 끝날지도요.",
@@ -40,34 +41,41 @@ const SITE_DATA = {
       "오늘은 파란색 물건을 하나 발견해 보세요.",
       "별일 없는 하루도 꽤 괜찮은 하루랍니다."
     ],
-    event: "현재 진행 중인 이벤트가 없습니다.\\n다음 이벤트를 기대해 주세요!"
+    event: "현재 진행 중인 이벤트가 없습니다.\n다음 이벤트를 기대해 주세요!"
   },
+
   pairs: [
-    // 페어를 추가하세요. image는 가로 커플 사진 경로, names는 사진 아래 표시할 이름입니다.
     {names:"이름 X 이름", image:"assets/images/pair.jpg"}
   ],
+
   friends: [
-    // 친구 링크를 추가하세요. image는 사진 경로, url은 이동할 링크입니다.
     {name:"친구 이름 01", note:"친구 소개 한 줄", image:"", url:""},
     {name:"친구 이름 02", note:"친구 소개 한 줄", image:"", url:""},
     {name:"친구 이름 03", note:"친구 소개 한 줄", image:"", url:""}
   ],
+
   characters: [
-    // gender는 "male"(남자) 또는 "female"(여자), prompt에는 캐릭터 외형 프롬프트 원문을 넣으세요. 이미지 경로 예: "assets/images/BKSL.png".
     {name:"백설", gender:"male", species:"dog", type:"OWNER CHARACTER", image:"assets/images/BKSL1.png", prompt:"1boy, male, exceptionally beautiful, breathtakingly gorgeous, distinctly feminine facial beauty, long elongated eyes, straight horizontally extended eye shape, long black eyelashes, fair skin with a healthy natural flush, small face, full plump lips, slightly upturned mouth corners, short black hair, front bangs fully covering the forehead, short neatly trimmed side hair, no long side locks, no hair hanging beside the cheeks, only the back hair extending downward to completely cover the nape of the neck, slightly longer back section, clean short sides, soft straight hair texture, multiple thin distinct white streaks naturally interwoven throughout the black hair, scattered white strands, clearly defined individual white highlight strands, irregularly distributed white strands, black hair remains overwhelmingly dominant, no split-color hairstyle, no separate color blocks, vivid bright blue eyes, luminous glowing irises, bright yellow star-shaped pupils, one distinct vertical scar running across the right eye, extending from above the eye to below it, softly defined squared shoulder line, broad shoulders, lean toned muscles, narrow waist, narrow hips, thick black leather collar resembling a belt around the neck, floppy black dog ears on top of the head, ears drooping down naturally on both sides, small yellow tag attached to the tip of the right dog ear, black dog tail subtly mixed with white fur", tags:["오너캐","강아지"]},
+
     {name:"백설 TS", gender:"female", species:"cat", type:"OWNER CHARACTER", image:"assets/images/BKSLTS1.png", prompt:"1girl, female, exceptionally handsome, breathtakingly beautiful, strikingly masculine facial beauty, handsome androgynous appearance, softly wavy long hair reaching the waist, 5:5 center-parted bangs, exposed forehead, naturally falling wispy loose strands, pure white hair as the dominant base color, distinct black hair streaks scattered throughout the white hair, clearly defined black highlight strands, partial black sections woven into the white hair rather than large solid black areas, sharp upturned eyes, piercing sharp gaze, bright golden yellow irises, vivid green heart-shaped pupils, long white eyelashes, reddish dark circles beneath the eyes, thin lips, soft pale pink lips, visible sharp canine teeth, thick white leather collar resembling a belt around the neck, fluffy white cat ears on top of the head, small yellow tag attached to the tip of the left cat ear, white cat tail subtly mixed with black fur", tags:["오너캐","고양이"]},
+
     {name:"청현", gender:"male", species:"other", type:"PERSONA", image:"assets/images/CGHN1.png", prompt:"1boy, male, exceptionally beautiful, breathtakingly gorgeous, delicate refined masculine beauty, pale white skin, dark navy-blue hair, medium-length hair reaching the collarbones, loose natural hairstyle, messy tousled hair, naturally loose flyaway strands, right front bangs swept aside and secured with two crossed bobby pins in an X shape, left side bangs flowing down to the collarbone, sharp upturned eyes, elongated eye corners, long elegant eyelashes, heterochromia, right eye with vivid teal iris, left eye with solid black iris and normal white sclera, one beauty mark beneath the left eye, one beauty mark beneath the lower lip, long horizontally extended elf-like ears, ears extending outward to the sides with slightly drooping tips", tags:["오드아이","엘프 귀"]},
+
     {name:"청현 TS", gender:"female", species:"other", type:"PERSONA", image:"assets/images/CGHNTS1.png", prompt:"1girl, female, exceptionally beautiful, breathtakingly gorgeous, delicate refined feminine beauty, pale white skin, slender slim physique, narrow shoulders, small chest, narrow hips, minimal feminine curves, long dark navy-blue hair reaching the waist, loose natural hairstyle, messy tousled hair, outward-flipped hair ends, naturally loose flyaway strands, right front bangs swept aside and secured with two crossed bobby pins in an X shape, left side bangs flowing down to the collarbone, sharp upturned eyes, elongated eye corners, long elegant eyelashes, heterochromia, right eye with vivid teal iris, left eye with solid black iris and normal white sclera, one beauty mark beneath the left eye, one beauty mark beneath the lower lip, long horizontally extended elf-like ears, ears extending outward to the sides with slightly drooping tips", tags:["오드아이","엘프 귀"]},
+
     {name:"이령", gender:"male", species:"other", type:"PERSONA", image:"assets/images/IRYG1.png", prompt:"1boy, male, exceptionally beautiful, breathtakingly gorgeous, distinctly feminine facial beauty, large round eyes, rounded eye shape, gently downturned eyes, elongated outer eye corners, long delicate eyelashes, fair skin with a healthy natural flush, small face, soft rounded facial contours, smooth gentle jawline, full plump lips, vivid red lips, long hair, slightly wavy hair, half-up hairstyle with a single braided section, side-swept bangs, exposed forehead, naturally falling wispy loose strands, blue-tinted gray hair, vivid saturated bright blue highlights concentrated at the roots on the crown of the head, golden irises, luminous glowing eyes, vivid orange pupils, heart-shaped pupils, slender neck, gently sloping squared shoulders with a soft shoulder line, hourglass-shaped tattoo on the right shoulder", tags:["장발","미인","모래시계 타투"]},
+
     {name:"구은하", gender:"female", species:"other", type:"PERSONA", image:"assets/images/GEHA1.png", prompt:"1girl, female, exceptionally beautiful, collarbone-length medium bob, voluminous rounded crown, layered haircut, soft airy layers, naturally feathered hair ends, slightly outward-flipped layered ends, softly curved face-framing side locks, sparse wispy see-through fringe, thin separated individual bangs, uneven delicate fringe strands, visible gaps between bangs, forehead subtly visible through the fringe, a few long loose strands falling naturally over the forehead, left side bangs tucked behind the ear, natural wispy flyaway strands around the face, deep reddish smoky rose hair as the dominant outer hair color, rich muted rose-red tones, mocha brown inner hair layer, clearly visible mocha brown underlayer beneath the reddish outer hair, distinct contrast between outer and inner hair colors, straight elongated eyes, large narrow eyes, long slender eye shape, smoky rose-colored long eyelashes, olive khaki irises, full plump lips, muted deep red lips, slightly upturned mouth corners, fair skin with a healthy natural flush, silver ring piercing at the exact center of the lower lip", tags:["피어싱"]},
+
     {name:"에이원", gender:"male", species:"other", type:"PERSONA", image:"assets/images/AONE1.png", prompt:"1boy, male, exceptionally handsome, pale ashen skin, messy disheveled black hair, rough unevenly cut hairstyle, spiky outward-flipped hair, back hair long enough to cover the nape of the neck, 5:5 center-parted hair, exposed forehead, naturally falling loose wispy strands, long narrow drooping eyes, elongated eye shape, vivid red eyes, long downward-curving eyelashes, dark red under-eye circles, prominent diagonal stitched scar running from the upper left forehead, across the bridge of the nose, to the lower right jawline, horizontal stitched scar across the neck, one silver hoop earring on each earlobe, black A001 tattoo beneath the left eye, muscular physique, broad shoulders, narrow waist, narrow hips, round snow leopard ears on top of the head, large thick and long snow leopard tail, black fur on both ears and tail, irregular dark golden spots and markings of various sizes across the ears and tail,", tags:["표범","흉터","타투"]},
+
     {name:"유온", gender:"male", species:"other", type:"PERSONA", image:"assets/images/YYON1.png", prompt:"1boy, male, exceptionally beautiful, platinum blonde hair, medium-length hair covering the nape of the neck, short braid starting from the crown and extending down behind the left ear, pale lime-green eyes, long platinum blonde eyelashes, sharp upturned eyes, red pupils, glasses worn low on the bridge of the nose, silver half-rim glasses, rimless upper frame, rounded silver lower rims, one beauty mark beside the right corner of the mouth", tags:["안경"]},
+
     {name:"캐릭터 이름 03", gender:"male", species:"other", type:"PERSONA", image:"assets/images/BKSLTS1.png", prompt:"", tags:["태그"]}
   ],
+
   prompts: [
-    // 새 항목 예시: category는 "prompt" 또는 "outfit"만 사용하세요.
-    // image는 assets/images/ 안에 넣은 사진 경로, text에는 복사할 프롬프트 원문을 넣습니다.
-    {id:"prompt-001", title:"헉...! 💘", category:"prompt", image:"assets/images/PROMPT1.PNG", text:`duplicated character twice, exactly two versions of the same character, identical appearance, identical hairstyle, identical facial features, identical outfit, normal human proportions,
+    {id:"prompt-001", title:"헉...! 💘", description:"", category:"prompt", image:"assets/images/PROMPT1.PNG", text:`duplicated character twice, exactly two versions of the same character, identical appearance, identical hairstyle, identical facial features, identical outfit, normal human proportions,
 LEFT SIDE: thighs-up portrait, slightly bent forward, body angled toward the left, both hands gripping and tightly wrinkling the fabric over the chest, clutching the area around the heart, deeply flustered posture,
 RIGHT SIDE: upper-body portrait, slightly angled toward the right, face intensely bright red with embarrassment, tiny red heart-shaped pupils, eyes slightly widened, mouth slightly open, lovestruck expression,
 both wearing exactly the same outfit: collared dress shirt underneath a soft knit sweater, tailored slacks,
@@ -75,35 +83,35 @@ fixed side-by-side composition, left character larger and visible from thighs up
 behind the LEFT character, a dramatic romantic arrow piercing through a large graphic heart, as if Cupid's arrow has just struck through the heart, playful symbolic illustration, no gore,
 subtle kitschy romantic aesthetic, small floating hearts, gentle heartbeat effects, delicate sparkles, a few comic-style motion accents, soft pastel background with red and pink accents, charming lovestruck atmosphere, stylish editorial illustration, clean balanced layout, horizontal composition,
 exactly two characters, same character design, same clothing, consistent appearance, no extra people`, tags:["가로 추천","심쿵"]},
-    {id:"prompt-002", title:"얼른 먹어줘, 응?", category:"prompt", image:"assets/images/PROMPT2.PNG", text:``, tags:["가로 세로 무관","김밥"]},
-    {id:"prompt-003", title:"나 힘들어", category:"prompt", image:"assets/images/PROMPT3.PNG", text:``, tags:["가로 추천","불미"]},
-    {id:"prompt-004", title:"아~ 지갑이 배부르네?", category:"prompt", image:"assets/images/PROMPT4.PNG", text:``, tags:["가로 추천","돈"]},
-    {id:"prompt-005", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (MALE ver)", category:"prompt", image:"assets/images/PROMPT5.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
-    {id:"prompt-006", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (FEMALE ver)", category:"prompt", image:"assets/images/PROMPT6.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
-    {id:"prompt-007", title:"산타할아버지 소원을 이루어 주세요 🌲", category:"prompt", image:"assets/images/PROMPT7.PNG", text:``, tags:["가로 추천","소원","크리스마스"]},
-    {id:"prompt-008", title:"아.. 섰다", category:"prompt", image:"assets/images/PROMPT8.PNG", text:``, tags:["세로 추천","3칸 만화"]},
-    {id:"prompt-009", title:"전 인형이 아닌데요..? 🧸", category:"prompt", image:"assets/images/PROMPT9.PNG", text:``, tags:["가로 추천","인형"]},
-    {id:"prompt-010", title:"웃으면 그 때처럼 행복하지 않을까?", category:"prompt", image:"assets/images/PROMPT10.png", text:``, tags:["가로 추천","아포칼립스"]},
-    {id:"prompt-011", title:"너 앞에선 멋진 모습만 보여줄래. 속은.. 내 의지가 아니잖아.💓", category:"prompt", image:"assets/images/PROMPT11.jpg", text:``, tags:["가로 추천","속마음"]},
-    {id:"prompt-012", title:"늦는 건 봐줄테니까 꼭 오기야", category:"prompt", image:"assets/images/PROMPT12.PNG", text:``, tags:["세로 추천","지각"]},
-    {id:"prompt-013", title:"나, 바다가 너무 보고싶어 🌊", category:"prompt", image:"assets/images/PROMPT13.png", text:``, tags:["가로 추천","욕조","바다","파도"]},
-    {id:"prompt-014", title:"마법 소녀/소년님, 팬분들이 굿즈를 내놓으라고 성화를...", category:"prompt", image:"assets/images/PROMPT14.PNG", text:"", tags:["세로 추천","마법 소녀","마법 소년","스티커"]},
-    {id:"prompt-015", title:"이 음율이 들리면 날 기억해줄래? 🎵", category:"prompt", image:"assets/images/PROMPT15.png", text:``, tags:["가로 추천","동양풍","악기"]},
-    {id:"prompt-016", title:"자- 세상에서 자기가 제일 멋있다는 듯이 📷✨", category:"prompt", image:"assets/images/PROMPT16.png", text:``, tags:["가로 추천","펑키"]},
-    {id:"prompt-017", title:"어디까지 알아보고 오셨죠?", category:"prompt", image:"assets/images/PROMPT17.png", text:``, tags:["가로 추천","굿즈"]},
-    {id:"prompt-018", title:"알아서 좀 가져가면 안되니", category:"prompt", image:"assets/images/PROMPT18.PNG", text:``, tags:["가로 추천","불량 산타","담배"]},
-    {id:"prompt-019", title:"숨, 쉬고 싶어?", category:"prompt", image:"assets/images/PROMPT19.png", text:``, tags:["세로 추천","불미","강압"]},
-    {id:"prompt-020", title:"무슨 맛이 좋아? (SWEETY ver)", category:"prompt", image:"assets/images/PROMPT20.png", text:``, tags:["세로 추천","화보","달달"]},
-    {id:"prompt-021", title:"무슨 맛이 좋아? (SALTY ver)", category:"prompt", image:"assets/images/PROMPT21.png", text:``, tags:["세로 추천","화보","짭잘"]},
-    {id:"prompt-022", title:"무슨 맛이 좋아? (BITTER ver)", category:"prompt", image:"assets/images/PROMPT22.png", text:``, tags:["세로 추천","화보","쓴"]},
-    {id:"prompt-023", title:"무슨 맛이 좋아? (SOUR ver)", category:"prompt", image:"assets/images/PROMPT23.png", text:``, tags:["세로 추천","화보","신"]},
-    {id:"prompt-024", title:"무슨 맛이 좋아? (SPICY ver)", category:"prompt", image:"assets/images/PROMPT24.png", text:``, tags:["세로 추천","화보","매운"]},
-    {id:"prompt-025", title:"야, 안놔?", category:"prompt", image:"assets/images/PROMPT25.png", text:``, tags:["세로 추천","묶음","밧줄"]},
-    {id:"prompt-026", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", category:"prompt", image:"assets/images/PROMPT26.png", text:``, tags:["가로 추천","컴퓨터","파일"]},
-    {id:"prompt-027", title:"책장 속의 작은 마을🏘️", category:"prompt", image:"assets/images/PROMPT27.png", text:``, tags:["가로 추천","소인국","마을","책장"]},
-    {id:"prompt-028", title:"프롬프트 이름", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
+
+    {id:"prompt-002", title:"얼른 먹어줘, 응?", description:"", category:"prompt", image:"assets/images/PROMPT2.PNG", text:``, tags:["가로 세로 무관","김밥"]},
+    {id:"prompt-003", title:"나 힘들어", description:"", category:"prompt", image:"assets/images/PROMPT3.PNG", text:``, tags:["가로 추천","불미"]},
+    {id:"prompt-004", title:"아~ 지갑이 배부르네?", description:"", category:"prompt", image:"assets/images/PROMPT4.PNG", text:``, tags:["가로 추천","돈"]},
+    {id:"prompt-005", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (MALE ver)", description:"", category:"prompt", image:"assets/images/PROMPT5.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
+    {id:"prompt-006", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (FEMALE ver)", description:"", category:"prompt", image:"assets/images/PROMPT6.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
+    {id:"prompt-007", title:"산타할아버지 소원을 이루어 주세요 🌲", description:"", category:"prompt", image:"assets/images/PROMPT7.PNG", text:``, tags:["가로 추천","소원","크리스마스"]},
+    {id:"prompt-008", title:"아.. 섰다", description:"", category:"prompt", image:"assets/images/PROMPT8.PNG", text:``, tags:["세로 추천","3칸 만화"]},
+    {id:"prompt-009", title:"전 인형이 아닌데요..? 🧸", description:"", category:"prompt", image:"assets/images/PROMPT9.PNG", text:``, tags:["가로 추천","인형"]},
+    {id:"prompt-010", title:"웃으면 그 때처럼 행복하지 않을까?", description:"", category:"prompt", image:"assets/images/PROMPT10.png", text:``, tags:["가로 추천","아포칼립스"]},
+    {id:"prompt-011", title:"너 앞에선 멋진 모습만 보여줄래. 속은.. 내 의지가 아니잖아.💓", description:"", category:"prompt", image:"assets/images/PROMPT11.jpg", text:``, tags:["가로 추천","속마음"]},
+    {id:"prompt-012", title:"늦는 건 봐줄테니까 꼭 오기야", description:"", category:"prompt", image:"assets/images/PROMPT12.PNG", text:``, tags:["세로 추천","지각"]},
+    {id:"prompt-013", title:"나, 바다가 너무 보고싶어 🌊", description:"", category:"prompt", image:"assets/images/PROMPT13.png", text:``, tags:["가로 추천","욕조","바다","파도"]},
+    {id:"prompt-014", title:"마법 소녀/소년님, 팬분들이 굿즈를 내놓으라고 성화를...", description:"", category:"prompt", image:"assets/images/PROMPT14.PNG", text:"", tags:["세로 추천","마법 소녀","마법 소년","스티커"]},
+    {id:"prompt-015", title:"이 음율이 들리면 날 기억해줄래? 🎵", description:"", category:"prompt", image:"assets/images/PROMPT15.png", text:``, tags:["가로 추천","동양풍","악기"]},
+    {id:"prompt-016", title:"자- 세상에서 자기가 제일 멋있다는 듯이 📷✨", description:"", category:"prompt", image:"assets/images/PROMPT16.png", text:``, tags:["가로 추천","펑키"]},
+    {id:"prompt-017", title:"어디까지 알아보고 오셨죠?", description:"", category:"prompt", image:"assets/images/PROMPT17.png", text:``, tags:["가로 추천","굿즈"]},
+    {id:"prompt-018", title:"알아서 좀 가져가면 안되니", description:"", category:"prompt", image:"assets/images/PROMPT18.PNG", text:``, tags:["가로 추천","불량 산타","담배"]},
+    {id:"prompt-019", title:"숨, 쉬고 싶어?", description:"", category:"prompt", image:"assets/images/PROMPT19.png", text:``, tags:["세로 추천","불미","강압"]},
+    {id:"prompt-020", title:"무슨 맛이 좋아? (SWEETY ver)", description:"", category:"prompt", image:"assets/images/PROMPT20.png", text:``, tags:["세로 추천","화보","달달"]},
+    {id:"prompt-021", title:"무슨 맛이 좋아? (SALTY ver)", description:"", category:"prompt", image:"assets/images/PROMPT21.png", text:``, tags:["세로 추천","화보","짭잘"]},
+    {id:"prompt-022", title:"무슨 맛이 좋아? (BITTER ver)", description:"", category:"prompt", image:"assets/images/PROMPT22.png", text:``, tags:["세로 추천","화보","쓴"]},
+    {id:"prompt-023", title:"무슨 맛이 좋아? (SOUR ver)", description:"", category:"prompt", image:"assets/images/PROMPT23.png", text:``, tags:["세로 추천","화보","신"]},
+    {id:"prompt-024", title:"무슨 맛이 좋아? (SPICY ver)", description:"", category:"prompt", image:"assets/images/PROMPT24.png", text:``, tags:["세로 추천","화보","매운"]},
+    {id:"prompt-025", title:"야, 안놔?", description:"", category:"prompt", image:"assets/images/PROMPT25.png", text:``, tags:["세로 추천","묶음","밧줄"]},
+    {id:"prompt-026", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", description:"", category:"prompt", image:"assets/images/PROMPT26.png", text:``, tags:["가로 추천","컴퓨터","파일"]},
+    {id:"prompt-027", title:"책장 속의 작은 마을🏘️", description:"", category:"prompt", image:"assets/images/PROMPT27.png", text:``, tags:["가로 추천","소인국","마을","책장"]},
+    {id:"prompt-028", title:"프롬프트 이름", description:"", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
   ]
 };
 
-// site.js에서 사용할 수 있도록 사이트 데이터를 전역에 연결합니다.
 window.SITE_DATA = SITE_DATA;
