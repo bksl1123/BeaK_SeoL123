@@ -105,4 +105,4 @@ exactly two characters, same character design, same clothing, consistent appeara
 };
 
 // site.js에서 사용할 수 있도록 사이트 데이터를 전역에 연결합니다.
-window.SITE_DATA = SITE_DATA;
+window.SITE_DATA = SITE_DATA};
