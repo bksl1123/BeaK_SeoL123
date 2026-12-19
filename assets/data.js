@@ -97,10 +97,10 @@ exactly two characters, same character design, same clothing, consistent appeara
     {id:"prompt-021", title:"무슨 맛이 좋아? (BITTER ver)", category:"prompt", image:"assets/images/PROMPT22.png", text:``, tags:["세로 추천","화보","쓴"]},
     {id:"prompt-022", title:"무슨 맛이 좋아? (SOUR ver)", category:"prompt", image:"assets/images/PROMPT23.png", text:``, tags:["세로 추천","화보","신"]},
     {id:"prompt-023", title:"무슨 맛이 좋아? (SPICY ver)", category:"prompt", image:"assets/images/PROMPT24.png", text:``, tags:["세로 추천","화보","매운"]},
-    {id:"prompt-023", title:"야, 안놔?", category:"prompt", image:"assets/images/PROMPT25.png", text:``, tags:["세로 추천","묶음","밧줄"]},
-    {id:"prompt-023", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", category:"prompt", image:"assets/images/PROMPT26.png", text:``, tags:["가로 추천","컴퓨터","파일"]},
-    {id:"prompt-023", title:"책장 속의 작은 마을🏘️", category:"prompt", image:"assets/images/PROMPT27.png", text:``, tags:["가로 추천","소인국","마을","책장"]},
-    {id:"prompt-024", title:"프롬프트 이름", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
+    {id:"prompt-024", title:"야, 안놔?", category:"prompt", image:"assets/images/PROMPT25.png", text:``, tags:["세로 추천","묶음","밧줄"]},
+    {id:"prompt-025", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", category:"prompt", image:"assets/images/PROMPT26.png", text:``, tags:["가로 추천","컴퓨터","파일"]},
+    {id:"prompt-026", title:"책장 속의 작은 마을🏘️", category:"prompt", image:"assets/images/PROMPT27.png", text:``, tags:["가로 추천","소인국","마을","책장"]},
+    {id:"prompt-027", title:"프롬프트 이름", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
   ]
 };
 
