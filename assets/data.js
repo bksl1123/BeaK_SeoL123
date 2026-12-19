@@ -10,12 +10,12 @@ const SITE_DATA = {
     name: "BEAK SEOL",
     profileImage: "assets/images/백설프로필1.png",
     introImage: "assets/images/백설의한마디1.png",
-    introTitle: "안녕하세요, 백설입니다.",
-    intro: "캐릭터를 만들고, 프롬프트를 쌓고, 마음에 드는 이미지와 아이디어를 기록합니다. 정리되지 않은 취향까지도 이곳에서는 전부 아카이브의 일부!",
-    likes: ["캐릭터 만들기", "예쁜 이미지", "키치한 디자인", "파란색"],
-    dislikes: ["너무 뻔한 것", "정리 강박", "과한 노란 색감"],
-    dogName: "강아지 오너캐 이름",
-    dogDescription: "메인 오너캐의 성격과 소개를 적어주세요.",
+    introTitle: "안녕하세요, 여러분 제가 바로 백설입니다.",
+    intro: "어떤 사람이든 귀엽고 이쁘게 봐주고 대해줄 수 있는 사람입니다. 사랑이 받고 싶으신가요? 얼른 내게로 - ⭐",
+    likes: ["귀여운 것", "이쁜 것", "여러분들?ㅎㅎ"],
+    dislikes: ["기본적인 예의도 안지키시는 분"],
+    dogName: "白雪",
+    dogDescription: "",
     dogImage: "",
     xUrl: "https://x.com/BeaK_SeoL123",
     spinUrl: "https://spin-spin.com/BeaK_SeoL123?v=1797684357157",
@@ -47,13 +47,15 @@ const SITE_DATA = {
   },
 
   pairs: [
-    {names:"이름 X 이름", image:"assets/images/pair.jpg"}
+    {names:"(아토카 데린) 청루 X 유안 (백설)", image:"assets/images/청루유안1.png"},
+    {names:"(백설) 권의연 X 차연희 (아토카 데린)", image:"assets/images/의연연희1.png"},
+    {names:"(아토카 데린) 디라 X 유은성 (백설)", image:"assets/images/디라은성1.png"}
   ],
 
   friends: [
     {name:"맛탕", note:"⭐", image:"assets/images/백설맛탕1.png", url:"https://t__tang.luv3r.me/"},
     {name:"월영", note:"⭐", image:"assets/images/백설월영1.png", url:"https://wolyeong-archive.vercel.app/"},
-    {name:"아토카 데린", note:"⭐", image:"assets/images/백설데린1.png", url:"https://atoka_derin_fr0.luv3r.me/"},
+    {name:"아토카 데린", note:"⭐", image:"assets/images/백설데린1.png", url:"https://atoka_derin_.luv3r.me/"},
     {name:"누리", note:"⭐", image:"assets/images/백설누리1.png", url:"https://kyypup.luv3r.me/"},
     {name:"이오", note:"⭐", image:"assets/images/백설이오1.png", url:"https://25-0-eoo.naru.pub/Dawn%20Orchid/"},
     {name:"뮤", note:"⭐", image:"assets/images/백설뮤1.png", url:"https://mumu1489.luv3r.me/"},
