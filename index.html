@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="ko">
 <head>
@@ -14,6 +15,7 @@
 <body>
   <div class="snow-grain" aria-hidden="true"></div>
   <div class="topline"><span>✦ PERSONAL ARCHIVE / EST. 2026</span><span>WELCOME TO THE WINTER WOODS</span></div>
+
   <header class="site-header">
     <a class="brand" href="#home" aria-label="BEAK SEOL home"><span class="brand-apple">✦</span><span>BEAK <i>SEOL</i></span></a>
     <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
@@ -88,17 +90,6 @@
       <div class="friends-grid" id="friendsList"></div>
     </section>
 
-
-
-
-
-
-
-
-
-
-
-
     <section class="closing section-shell"><div class="closing-line"></div><p>THE END OF THIS PATH, NOT THE STORY.</p><span>🍎</span><a href="#home">BACK TO THE TOP ↑</a></section>
   </main>
 
@@ -110,10 +101,11 @@
     <div class="modal-backdrop" data-close-modal></div>
     <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
       <button class="modal-close" type="button" aria-label="닫기" data-close-modal>×</button>
-      <p class="eyebrow" id="modalCategory">PROMPT DETAIL</p><h2 id="modalTitle">PROMPT TITLE</h2>
+      <p class="eyebrow" id="modalCategory">PROMPT DETAIL</p>
+      <h2 id="modalTitle">PROMPT TITLE</h2>
       <div class="modal-main-image" id="modalMainImage"></div>
       <div class="modal-gallery" id="modalGallery"></div>
-      <div class="modal-note"><label for="promptNote">A LITTLE NOTE / DESCRIPTION</label><textarea id="promptNote" rows="3" placeholder="이 프롬프트에 대한 설명이나 사용 메모를 적어두세요."></textarea><small>메모는 현재 브라우저에 저장됩니다.</small></div>
+      <div class="modal-description" id="modalDescription" hidden></div>
       <div class="modal-copy-row"><span>THE PROMPT IS HIDDEN</span><button id="copyPrompt" class="copy-main">COPY PROMPT ↗</button></div>
       <p class="modal-copy-status" id="modalCopyStatus" aria-live="polite"></p>
     </article>
@@ -123,3 +115,4 @@
   <script src="assets/winter.js"></script>
 </body>
 </html>
+
