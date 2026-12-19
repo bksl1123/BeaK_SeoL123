@@ -85,32 +85,516 @@ behind the LEFT character, a dramatic romantic arrow piercing through a large gr
 subtle kitschy romantic aesthetic, small floating hearts, gentle heartbeat effects, delicate sparkles, a few comic-style motion accents, soft pastel background with red and pink accents, charming lovestruck atmosphere, stylish editorial illustration, clean balanced layout, horizontal composition,
 exactly two characters, same character design, same clothing, consistent appearance, no extra people`, tags:["가로 추천","심쿵"]},
 
-  {id:"prompt-002", title:"얼른 먹어줘, 응?", description:"", category:"prompt", image:"assets/images/PROMPT2.PNG", text:``, tags:["가로 세로 무관","김밥"]},
-  {id:"prompt-003", title:"나 힘들어", description:"", category:"prompt", image:"assets/images/PROMPT3.PNG", text:``, tags:["가로 추천","불미"]},
-  {id:"prompt-004", title:"아~ 지갑이 배부르네?", description:"", category:"prompt", image:"assets/images/PROMPT4.PNG", text:``, tags:["가로 추천","돈"]},
-  {id:"prompt-005", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (MALE ver)", description:"[HANBOK COLOR]부분을 수정하여 한복의 색감을 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT5.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
-  {id:"prompt-006", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (FEMALE ver)", description:"[HANBOK COLOR]부분을 수정하여 한복의 색감을 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT6.PNG", text:``, tags:["가로 추천","동양풍","산책"]},
-  {id:"prompt-007", title:"산타할아버지 소원을 이루어 주세요 🌲", description:"의상 지정되어있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT7.PNG", text:``, tags:["가로 추천","소원","크리스마스"]},
-  {id:"prompt-008", title:"아.. 섰다", description:"캐릭터1이 얼굴이 붉어지는 쪽입니다.", category:"prompt", image:"assets/images/PROMPT8.PNG", text:``, tags:["세로 추천","3칸 만화"]},
-  {id:"prompt-009", title:"전 인형이 아닌데요..? 🧸", description:"[ANIMAL 1/2]를 수정하시면 동물인형의 종류를 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT9.PNG", text:``, tags:["가로 추천","인형"]},
-  {id:"prompt-010", title:"웃으면 그 때처럼 행복하지 않을까?", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT10.png", text:``, tags:["가로 추천","아포칼립스"]},
-  {id:"prompt-011", title:"너 앞에선 멋진 모습만 보여줄래. 속은.. 내 의지가 아니잖아.💓", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT11.jpg", text:``, tags:["가로 추천","속마음"]},
-  {id:"prompt-012", title:"늦는 건 봐줄테니까 꼭 오기야", description:"의상과 글자가 지정되어 있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT12.PNG", text:``, tags:["세로 추천","지각"]},
-  {id:"prompt-013", title:"나, 바다가 너무 보고싶어 🌊", description:"의상 지정되어있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT13.png", text:``, tags:["가로 추천","욕조","바다","파도"]},
-  {id:"prompt-014", title:"마법 소녀/소년님, 팬분들이 굿즈를 내놓으라고 성화를...", description:"", category:"prompt", image:"assets/images/PROMPT14.PNG", text:"", tags:["세로 추천","마법 소녀","마법 소년","스티커"]},
-  {id:"prompt-015", title:"이 음율이 들리면 날 기억해줄래? 🎵", description:"", category:"prompt", image:"assets/images/PROMPT15.png", text:``, tags:["가로 추천","동양풍","악기"]},
-  {id:"prompt-016", title:"자- 세상에서 자기가 제일 멋있다는 듯이 📷✨", description:"", category:"prompt", image:"assets/images/PROMPT16.png", text:``, tags:["가로 추천","펑키"]},
-  {id:"prompt-017", title:"어디까지 알아보고 오셨죠?", description:"프롬포트가 다소 깁니다", category:"prompt", image:"assets/images/PROMPT17.png", text:``, tags:["가로 추천","굿즈"]},
-  {id:"prompt-018", title:"알아서 좀 가져가면 안되니", description:"", category:"prompt", image:"assets/images/PROMPT18.PNG", text:``, tags:["가로 추천","불량 산타","담배"]},
-  {id:"prompt-019", title:"숨, 쉬고 싶어?", description:"", category:"prompt", image:"assets/images/PROMPT19.png", text:``, tags:["세로 추천","불미","강압"]},
-  {id:"prompt-020", title:"무슨 맛이 좋아? (SWEETY ver)", description:"", category:"prompt", image:"assets/images/PROMPT20.png", text:``, tags:["세로 추천","화보","달달"]},
-  {id:"prompt-021", title:"무슨 맛이 좋아? (SALTY ver)", description:"", category:"prompt", image:"assets/images/PROMPT21.png", text:``, tags:["세로 추천","화보","짭잘"]},
-  {id:"prompt-022", title:"무슨 맛이 좋아? (BITTER ver)", description:"", category:"prompt", image:"assets/images/PROMPT22.png", text:``, tags:["세로 추천","화보","쓴"]},
-  {id:"prompt-023", title:"무슨 맛이 좋아? (SOUR ver)", description:"", category:"prompt", image:"assets/images/PROMPT23.png", text:``, tags:["세로 추천","화보","신"]},
-  {id:"prompt-024", title:"무슨 맛이 좋아? (SPICY ver)", description:"", category:"prompt", image:"assets/images/PROMPT24.png", text:``, tags:["세로 추천","화보","매운"]},
-  {id:"prompt-025", title:"야, 안놔?", description:"", category:"prompt", image:"assets/images/PROMPT25.png", text:``, tags:["세로 추천","묶음","밧줄"]},
-  {id:"prompt-026", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT26.png", text:``, tags:["가로 추천","컴퓨터","파일"]},
-  {id:"prompt-027", title:"책장 속의 작은 마을🏘️", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT27.png", text:``, tags:["가로 추천","소인국","마을","책장"]},
+  {id:"prompt-002", title:"얼른 먹어줘, 응?", description:"", category:"prompt", image:"assets/images/PROMPT2.PNG", text:`[CHARACTER & COMPOSITION]
+exactly two depictions of the same character, identical hair, eyes, facial features, colors and distinguishing features,
+one normal-sized version and one miniature chibi version of the same character,
+no additional characters, no duplicated normal-sized bodies.
+
+The normal-sized version stands outside an open front door, visible from thighs up, holding a large wide platter with both hands. Head tilted slightly, friendly smile, wearing a messy, stained chef uniform.
+
+The platter is piled with Korean gimbap rolls, neatly arranged into a small pyramid.
+
+The tiny chibi version of the same character sits at the very top of the gimbap pyramid. Cute compact chibi proportions, slightly larger than palm-sized, short legs dangling naturally over the gimbap rolls.
+
+[CHIBI DETAIL]
+The chibi's upper body is wrapped in thick black fabric, forming a distinct rounded cylindrical shape like a Korean gimbap roll. Tightly wrapped, smooth black outer surface, clearly visible tube-like silhouette.
+Only the upper body is covered. Head remains visible above the wrapping, both short legs are uncovered and dangling below it.
+
+[VIEW & BACKGROUND]
+First-person perspective from inside the house, looking slightly downward through the open doorway.
+Cozy illustrated apartment entrance, wooden door, shoe cabinet and small plants.
+
+[ART STYLE]
+Polished 2D anime illustration, clean linework, soft painterly shading, warm pastel colors, cute kitschy accents, tiny sparkles and playful doodles.
+Fully illustrated background, no photorealism, no 3D rendering.
+
+Horizontal composition, clear size contrast, both versions of the same character distinctly visible, balanced and uncluttered layout.`, tags:["가로 세로 무관","김밥"]},
+  {id:"prompt-003", title:"나 힘들어", description:"", category:"prompt", image:"assets/images/PROMPT3.PNG", text:`1character, sitting on the floor, high-angle perspective looking down at the character from above, character appearing small in the frame, looking up toward the viewer with teary watery eyes that are slightly unfocused and dazed,
+clothes pulled down and hanging loosely around the waist, completely not wearing pants, lower body exposed, soft thighs and hips visible,
+face intensely flushed bright crimson from deep embarrassment and pleasure, heavy blush covering cheeks, nose and ears, overwhelmed and melting expression, mouth slightly open with trembling lips, weak breath escaping, several beads of sweat on the face,
+body suddenly flinching and jolting, sharp small involuntary twitches and trembling running through the body, soft thighs tensing and gently closing then relaxing, abdomen faintly contracting,
+shy yet melting body language, sinking into the floor, overwhelmed and dissolving atmosphere, thick mix of deep shame and helpless pleasure,
+detailed skin rendering, soft lighting, polished 2D anime illustration, upper and lower body both clearly visible, intimate high-angle composition`, tags:["가로 추천","불미"]},
+  {id:"prompt-004", title:"아~ 지갑이 배부르네?", description:"", category:"prompt", image:"assets/images/PROMPT4.PNG", text:`[CHARACTER COUNT & LAYOUT]
+exactly 7 depictions of the same character, one normal-sized character and six tiny chibi versions, identical hair, eyes, facial features and colors.
+Fixed horizontal arrangement:
+3 chibis + 1 normal-sized character + 3 chibis.
+One large upper-body portrait in the center, six full-body chibis arranged in a neat horizontal row, three on each side. All chibis completely visible from head to toe, evenly spaced.
+[OUTFIT]
+Matching black sporty zip-up track jackets with white triple-stripe details along the sleeves, paired with black athletic track pants.
+[MAIN CHARACTER]
+Normal human proportions, centered upper-body portrait.
+Extremely excited jackpot-winning expression, huge delighted smile, sparkling eyes, raised eyebrows, flushed cheeks, overflowing happiness, looking directly at the viewer.
+One hand raised in an enthusiastic celebratory gesture.
+[FIXED CHIBI DANCE POSES]
+Six tiny chibis with exaggerated super-deformed proportions, each displaying a different joyful celebration pose:
+1.Far left: both arms raised high, one knee lifted, mouth wide open in excitement.
+2.Left middle: arms stretched sideways, leaning left, laughing brightly.
+3.Left inner: one hand making a V-sign, other arm raised, eyes sparkling.
+4.Right inner: hands on hips, knees bent, grinning excitedly.
+5.Right middle: one arm pointing upward, one leg kicked backward, cheering.
+6.Far right: jumping with both fists raised, eyes squeezed shut with happiness.
+All six have different energetic expressions, joyful open-mouth smiles, sparkling eyes and rosy cheeks.
+[BACKGROUND]
+Clean and vibrant kitschy jackpot celebration poster, enormous glossy golden "10000000" lettering prominently displayed behind the character, thick dimensional typography with crisp edges and metallic reflections.
+A few large golden coins and neatly scattered banknotes floating around the character, clearly defined shapes, detailed embossed coin designs, realistic paper folds, crisp edges and polished textures.
+Bright gold, red and yellow color palette, playful celebratory atmosphere, clean balanced composition, high-quality anime illustration, sharp focus, refined details.
+No extra decorations, no stars, no patterns, no confetti, no lottery tickets, no blurry or distorted props.
+[ART STYLE]
+High-quality polished 2D anime illustration, bold crisp lineart, strong confident outlines, varied line weight, detailed clean rendering, refined cel shading, vivid saturated colors.
+Bright gold, red and yellow palette, strong contrast, glossy highlights, clean pop-art poster composition, extremely kitschy and exuberant.
+Horizontal wide composition, precise 3-1-3 arrangement, central character dominant, all six chibis clearly visible, dynamic but organized layout.`, tags:["가로 추천","돈"]},
+  {id:"prompt-005", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (MALE ver)", description:"[HANBOK COLOR]부분을 수정하여 한복의 색감을 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT5.PNG", text:`[CHARACTER]
+Exactly one male character, a single individual only. Preserve the original male character's identity, facial features, hairstyle, gender and body proportions.
+[OUTFIT]
+Authentic traditional Korean men's winter hanbok, beautifully crafted and richly detailed.
+A traditional padded jeogori with a clean overlapping front closure, long fabric goreum ties, a neatly structured collar and wide traditional sleeves.
+Loose traditional baji trousers with a naturally voluminous shape, gathered neatly at the ankles.
+A long, elegant winter durumagi coat layered over the jeogori, with a structured straight silhouette, broad sleeves, traditional collar and overlapping front panels.
+Thick quilted inner lining, softly padded fabric, subtle traditional woven patterns, delicate tonal embroidery along the collar and sleeve edges.
+Entire outfit in [HANBOK COLOR], a unified monochromatic color scheme, bright and luminous but refined, matching all garments in harmonious shades.
+[POSE & EXPRESSION]
+Standing in front of a traditional stone stepping-stone bridge, gently extending one hand toward the viewer as if inviting someone to take it.
+Body slightly turned sideways, head turned toward the viewer, bright radiant smile, cheerful and affectionate expression.
+[BACKGROUND]
+A beautiful traditional Korean winter landscape, a quiet river, a stone stepping-stone bridge crossing the water, snow-covered riverbanks, snow-covered rocks and bare winter trees, distant traditional Korean architecture.
+[ATMOSPHERE]
+Quiet winter dawn, pale blue morning sky, soft golden early morning light, delicate mist rising above the river, peaceful and nostalgic early morning stroll.
+[COMPOSITION]
+One male character only, exactly one person in the entire image.
+Three-quarter side view, medium-full shot, visible from head to knees, extended hand reaching slightly toward the camera.
+Character as the sole focal point, natural anatomy, no additional people, no duplicate character, no second figure, no split composition, no alternate version.`, tags:["가로 추천","동양풍","산책"]},
+  {id:"prompt-006", title:"홀로 걷기엔 새벽은 춥구나 ❄️ (FEMALE ver)", description:"[HANBOK COLOR]부분을 수정하여 한복의 색감을 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT6.PNG", text:`[CHARACTER]
+Exactly one female character, a single individual only. Preserve the original female character's identity, facial features, hairstyle, gender and body proportions.
+[OUTFIT]
+Authentic traditional Korean women's winter hanbok, beautifully crafted and richly detailed.
+A fitted traditional jeogori with elegant curved seams, a delicate rounded collar, overlapping front closure, long goreum ties and graceful wide sleeves.
+A full-length voluminous chima skirt with generous flowing folds, layered fabric and a beautifully rounded traditional silhouette.
+A warm padded winter durumagi layered over the hanbok, with a refined traditional collar, softly structured shoulders and elegant flowing sleeves.
+Thick quilted inner layers, warm traditional fabrics, subtle woven patterns, delicate tonal embroidery along the collar, cuffs and skirt hem.
+Entire outfit in [HANBOK COLOR], a unified monochromatic color scheme, bright and luminous but refined, matching all garments in harmonious shades.
+[POSE & EXPRESSION]
+Standing in front of a traditional stone stepping-stone bridge, gently extending one hand toward the viewer as if inviting someone to take it.
+Body slightly turned sideways, head turned toward the viewer, bright radiant smile, cheerful and affectionate expression.
+[BACKGROUND]
+A beautiful traditional Korean winter landscape, a quiet river, a stone stepping-stone bridge crossing the water, snow-covered riverbanks, snow-covered rocks and bare winter trees, distant traditional Korean architecture.
+[ATMOSPHERE]
+Quiet winter dawn, pale blue morning sky, soft golden early morning light, delicate mist rising above the river, peaceful and nostalgic early morning stroll.
+[COMPOSITION]
+One female character only, exactly one person in the entire image.
+Three-quarter side view, medium-full shot, visible from head to knees, extended hand reaching slightly toward the camera.
+Character as the sole focal point, natural anatomy, no additional people, no duplicate character, no second figure, no split composition, no alternate version.`, tags:["가로 추천","동양풍","산책"]},
+  {id:"prompt-007", title:"산타할아버지 소원을 이루어 주세요 🌲", description:"의상 지정되어있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT7.PNG", text:`[COMPOSITION]
+Cozy indoor scene, single chibi character sitting near a large floor-to-ceiling window, medium-wide composition, character positioned near the window, full chibi body visible, large window occupying much of the background, cinematic framing, warm and peaceful atmosphere.
+[POSE]
+Sitting comfortably on a soft floor cushion in front of the window, body facing the window, head tilted slightly upward, both hands pressed gently together in front of the chest as if making a heartfelt wish, palms touching each other, fingers pointing upward and held neatly together, elbows relaxed, eyes gently closed, quietly making a wish while sitting by the rainy window.
+[EXPRESSION]
+Eyes softly closed, peaceful and hopeful expression, a tiny gentle smile, serene and dreamy atmosphere.
+[OUTFIT]
+Soft white knitted sweater, cozy oversized fit, thick fluffy knit texture, warm winter clothing.
+[BACKGROUND]
+A large expansive window with elegant curtains hanging on both sides, heavy rain pouring outside, countless raindrops streaming down the glass, visible rain streaks and droplets, dim overcast daytime sky, dark gloomy atmosphere outside due to the heavy rain.
+Inside the room, a beautifully decorated Christmas tree standing nearby, two or three neatly wrapped Christmas gift boxes placed around the base of the tree, gifts in tasteful festive wrapping paper with elegant ribbons, warm glowing Christmas lights, delicate fairy lights draped around the room, soft golden illumination, cozy living room interior, warm wooden flooring, comfortable winter atmosphere.
+[LIGHTING & REFLECTION]
+Strong contrast between the warm golden lighting inside and the cool dark rainy daylight outside, warm indoor lights softly reflecting across the window glass, a very faint and delicate reflection of the chibi character visible on the window, subtle glass reflections, gentle ambient glow, soft diffused lighting.
+[STYLE]
+Adorable super-deformed chibi proportions, oversized head, tiny compact body, short limbs, soft rounded shapes, detailed cozy interior illustration, beautiful atmospheric lighting, delicate environmental details, polished illustration.`, tags:["가로 추천","소원","크리스마스"]},
+  {id:"prompt-008", title:"아.. 섰다", description:"캐릭터1이 얼굴이 붉어지는 쪽입니다.", category:"prompt", image:"assets/images/PROMPT8.PNG", text:`[CHARACTER 1 - APPEARANCE]
+(Insert Character 1's appearance here)
+Character 1's appearance must remain consistent throughout all panels.
+[CHARACTER 2 - APPEARANCE]
+(Insert Character 2's appearance here)
+Character 2's appearance must remain consistent throughout all panels.
+Never mix or transfer appearance traits between the two characters.
+[COMPOSITION]
+vertical comic strip, exactly 3 horizontal panels stacked vertically, three clearly separated panels, consistent character designs throughout, upper-body focused in every panel, clean comic layout
+[PANEL 1]
+Character 1 and Character 2 shown from the upper body.
+Character 2 leaning close and giving Character 1 a gentle kiss on the cheek.
+Character 1 remaining still, slightly surprised by the sudden affection.
+Cute romantic atmosphere, small floating hearts around them.
+Clean simple background.
+[PANEL 2]
+Same pose and composition as the previous panel.
+Character 2 still kissing Character 1 on the cheek.
+Character 1's face suddenly turning intensely bright red, deep blush spreading across the cheeks, ears and neck.
+Eyes widened in shock, body frozen stiff, visibly overwhelmed by the unexpected kiss.
+Small comic-style surprise effects.
+[PANEL 3]
+Character 1 and Character 2 shown from the upper body.
+Character 1's face and neck intensely flushed red, biting their lower lip, one hand pressed against their own forehead as if desperately trying to compose themselves, the other hand gently pushing against Character 2's forehead to create a little distance.
+Character 1 looking completely overwhelmed, flustered and emotionally excited, struggling to contain their feelings after receiving the cheek kiss.
+Character 2 positioned close in front of Character 1.
+[BACKGROUND - PANEL 3]
+soft warm red gradient background, several bold upward-pointing arrows behind Character 1, multiple arrows rising upward to visually symbolize overwhelming excitement and surging emotions, subtle comic emphasis lines, cute decorative symbols
+[BACKGROUND]
+minimal clean backgrounds in the first two panels, simple pastel tones, small heart and sparkle decorations, uncluttered composition
+[STYLE]
+high-quality anime comic illustration, expressive facial acting, clear panel separation, consistent character proportions, clean lineart, vivid colors, cute romantic comedy atmosphere`, tags:["세로 추천","3칸 만화"]},
+  {id:"prompt-009", title:"전 인형이 아닌데요..? 🧸", description:"[ANIMAL 1/2]를 수정하시면 동물인형의 종류를 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT9.PNG", text:`[CHARACTER PLUSH DOLL]
+one small chibi plush doll based on the character, soft rounded stuffed-toy body proportions, oversized head, short stubby arms and legs, small plump body, soft cotton-stuffed silhouette, preserve the character's original hairstyle, hair color, eye color and recognizable facial features, natural illustrated eyes, no button eyes, no visible sewing seams on the character, wearing a cute coordinated outfit chosen to suit the character, miniature plush clothing, charming handmade stuffed doll appearance
+[ANIMAL PLUSH DOLLS]
+two adorable animal plush dolls, one [ANIMAL 1] plush doll and one [ANIMAL 2] plush doll, soft stuffed fabric, rounded shapes, simple embroidered facial features, tiny black button eyes, visible sewing seams, handmade plush toy appearance, clearly recognizable animal species
+[ARRANGEMENT]
+the character plush doll sitting snugly between the two animal plush dolls, all three dolls placed close together, slightly leaning against each other, facing forward, neatly arranged side by side, character doll in the center
+[BACKGROUND]
+cozy glass display cabinet, all three plush dolls displayed neatly on a wooden shelf, warm wooden interior, delicate decorative ornaments, small vintage trinkets, subtle lace details, soft ambient lighting, charming collectible doll display
+[STYLE]
+high-quality anime illustration, soft plush fabric texture, rounded stuffed-toy proportions, warm cozy atmosphere, detailed miniature clothing, carefully arranged composition
+[NEGATIVE]
+ball-jointed doll, articulated joints, porcelain doll, plastic body, realistic human body proportions, button eyes on the character, visible sewing seams on the character, extra dolls, extra limbs, messy arrangement`, tags:["가로 추천","인형"]},
+  {id:"prompt-010", title:"웃으면 그 때처럼 행복하지 않을까?", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT10.png", text:`[CHARACTER]
+solo character, normal realistic human proportions
+[OUTFIT]
+random stylish outfit that naturally suits the character and post-apocalyptic urban atmosphere, creatively designed clothing, well-coordinated colors and layers, fashionable silhouette, natural fabric details, visually appealing styling
+[POSE]
+walking alone in the middle of an abandoned city road, both arms spread wide open to either side, palms facing upward, head slightly tilted back, carefree and energetic walking posture, completely exposed to the rain, no umbrella
+[EXPRESSION]
+bright wide smile, laughing joyfully with mouth open, eyes curved with delight, carefree and almost childishly excited expression, strangely cheerful in the middle of the apocalypse
+[WET APPEARANCE]
+completely drenched from head to toe, thoroughly soaked hair clinging to the forehead, cheeks and neck, wet strands sticking together, water droplets running down the face and neck, soaked clothing clinging naturally to the body, heavy wet fabric, darkened fabric from rainwater, dripping sleeves and hems, water streaming from fingertips, arms and elbows, wet shoes, water dripping from the entire body
+[BACKGROUND]
+desolate post-apocalyptic city, ruined buildings lining both sides of the road, abandoned and wrecked cars, broken traffic lights, damaged street signs, scattered debris, cracked asphalt, overgrown weeds emerging through the pavement
+[WEATHER]
+heavy continuous rainfall across the entire city, dense visible rain streaks, rainwater cascading over the character's hair and shoulders, water splashing around the legs with every step, puddles covering the road, ripples spreading across the water, realistic wet reflections on the asphalt
+[SKY]
+clear bright blue sky above the ruined city, scattered soft white clouds, sunlight breaking through the clouds, patches of blue sky clearly visible, strong contrast between the beautiful weather and the pouring rain
+[COMPOSITION]
+wide cinematic shot, full-body character visible in the middle of the road, character moderately small within the frame, expansive ruined city scenery, strong environmental storytelling
+[ATMOSPHERE]
+surreal post-apocalyptic contrast, eerie peacefulness, strangely joyful and unsettling mood, beautiful yet desolate scenery
+[LIGHTING & COLOR]
+vivid colors, bright blue sky, cool gray ruined city, rich clothing colors, shimmering reflections on wet asphalt, cinematic natural lighting, crisp contrast between sunlight and rain
+[STYLE]
+high-quality anime illustration, detailed post-apocalyptic environment, cinematic composition, expressive character, rich environmental details
+[NEGATIVE]
+zombies, monsters, other people, umbrella, shelter, indoor scene, dry road, dry hair, dry clothing, perfectly styled hair, dark stormy sky, night, chibi, super deformed, cropped feet, cropped body`, tags:["가로 추천","아포칼립스"]},
+  {id:"prompt-011", title:"너 앞에선 멋진 모습만 보여줄래. 속은.. 내 의지가 아니잖아.💓", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT11.jpg", text:`[COMPOSITION]
+vertical composition, main character positioned at the lower center, facing forward and looking directly at the viewer, chest-up portrait.
+[MAIN CHARACTER]
+calm and composed expression, pretending to be nonchalant as if the confession meant nothing special. Both ears vividly flushed bright red, a few small sweat droplets near the temples and cheeks, subtly betraying their embarrassment and nervous excitement.
+[INNER WORLD]
+a large, clearly defined thought cloud floating above the character's head, occupying the upper half of the image and visually connected to the character.
+Inside the thought cloud, exactly three miniature chibi versions of the same character:
+CHIBI 1: jumping excitedly with both arms raised, intensely blushing, sparkling eyes, surrounded by floating hearts.
+CHIBI 2: sitting on a giant heart, hugging a small heart-shaped cushion tightly, cheeks bright red, wearing a lovestruck and bashful smile.
+CHIBI 3: spinning joyfully with both arms spread out, heavily flushed cheeks, surrounded by floating hearts and tiny sparkles.
+All three chibis have identical appearances and matching outfits. Their expressions and movements are exaggerated with overwhelming happiness, romantic excitement, and delight. Arrange them in a balanced triangular composition, clearly separated from one another.
+[THOUGHT CLOUD BACKGROUND]
+fluffy clouds, oversized hearts, ribbons, sparkling stars, cute stickers, glossy candy-like decorations, playful pop-art patterns, kitschy and dreamy atmosphere.
+[COLOR TONE]
+[INSERT COLOR HERE]
+Apply the selected color tone consistently across the entire image, including the characters, chibis, thought cloud, decorations, speech bubble, and background.
+[SPEECH BUBBLE]
+one additional, separate ordinary dialogue bubble positioned near the main character, completely independent from the thought cloud. Its tail clearly points toward the main character.
+Exact Korean dialogue:
+"응, 좋아"
+Use bold, thick lettering with prominent strokes and excellent readability. Keep the text fully visible inside the speech bubble.
+[VISUAL STRUCTURE]
+the thought cloud and speech bubble must remain completely separate. The thought cloud contains exactly three excited chibi characters, while the speech bubble contains only the spoken dialogue.
+Emphasize the contrast between the main character's outwardly calm demeanor and their secretly overjoyed inner feelings. Keep all elements clearly separated, balanced, and visually organized. No additional characters, no duplicated chibis.`, tags:["가로 추천","속마음"]},
+  {id:"prompt-012", title:"늦는 건 봐줄테니까 꼭 오기야", description:"의상과 글자가 지정되어 있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT12.PNG", text:`[COMPOSITION]
+a stylish three-panel editorial collage layout with three distinct sections:
+LEFT PANEL:
+one large, tall vertical panel occupying the entire left side. Full-body character standing outdoors, casually leaning against a wall or fence, looking directly at the viewer with a bright, welcoming smile while waving with one hand. Holding a smartphone in the other hand.
+RIGHT TOP PANEL:
+a smaller rectangular portrait panel showing the same character's face and shoulders in close-up, smiling brightly and warmly at the viewer.
+RIGHT BOTTOM PANEL:
+a smaller rectangular panel featuring a close-up of a smartphone screen. The phone display shows a simple memo app interface, resembling a clean digital notepad. Include the exact Korean text inside the memo app:
+"언제 오지..?"
+The text should look casually handwritten within the memo screen, with a minimal and natural note-taking app design.
+[PANEL LAYOUT]
+three panels arranged with generous white negative space between them. Clean white margins separating each section, not tightly packed together. The panels should have slightly varied sizes while maintaining a balanced editorial composition.
+[OVERLAPPING ELEMENTS]
+the character naturally breaks through the panel boundaries, with parts of their body extending beyond the rectangular frames and overlapping onto the surrounding white space. Create a layered paper-collage effect, as if the character is popping out of the panels. Keep the overlaps intentional and visually clean.
+[OUTFIT]
+casual university student fashion:
+wide-fit blue denim jeans
+fitted gray ribbed tank top
+loose white button-up shirt worn open
+black backpack hanging from one shoulder
+burgundy baseball cap hanging from the right-side belt loop of the jeans, attached directly by threading the belt loop through the cap's open rear adjustment strap. The cap dangles naturally at the right hip.
+[VISUAL DETAILS]
+all three panels feature the same character with consistent appearance and outfit. Maintain generous white space around the panels and overlapping character elements. Clear panel separation, playful layered composition, balanced spacing, no clutter, no extra characters.`, tags:["세로 추천","지각"]},
+  {id:"prompt-013", title:"나, 바다가 너무 보고싶어 🌊", description:"의상 지정되어있으니 편히 수정해주세요.", category:"prompt", image:"assets/images/PROMPT13.png", text:`[SCENE]
+an elegant luxurious bathroom, a large bathtub, magnificent floor-to-ceiling window behind the bathtub, long flowing curtains, a small decorative globe on the windowsill.
+[CHARACTER]
+wearing a loose white button-up shirt, completely soaked wet clothes, drenched hair with wet strands falling naturally.
+[POSE & EXPRESSION]
+partially submerged in the bathtub, one arm draped over the bathtub rim, upper body leaning against the edge. Head tilted and resting on the arm, gazing down at the hand with a vacant, hollow expression.
+[WATER]
+deep blue-emerald water with cool sapphire undertones, luminous translucent surface gradually fading into dark midnight blue depths, seemingly bottomless, bathtub floor completely invisible. Faint distant silhouettes of jellyfish and fish beneath the water. Crimson flower petals and long slender vine leaves floating on the surface.
+[OVERFLOWING WAVES]
+immense amounts of water overflowing from the bathtub, spilling over its edges in dramatic rolling wave formations, curling ocean-like crests, flowing translucent waves cascading down the bathtub and spreading across the floor.
+[CAMERA & LIGHTING]
+high-angle view from above, soft natural window light, cool blue reflections, surreal dreamlike atmosphere, profound emptiness and loneliness.`, tags:["가로 추천","욕조","바다","파도"]},
+  {id:"prompt-014", title:"마법 소녀/소년님, 팬분들이 굿즈를 내놓으라고 성화를...", description:"", category:"prompt", image:"assets/images/PROMPT14.PNG", text:`[ART STYLE]
+cute stylized character illustration, subtle cartoon deformation, charming and playful illustration style, slightly exaggerated expressive features, balanced natural human anatomy, neither realistic nor super-deformed SD chibi
+[CHARACTER PROPORTIONS]
+natural human body proportions, normally proportioned head, torso, arms and legs, moderately stylized anatomy, naturally slim limbs, balanced body silhouette, gently simplified anatomy, no exaggerated body deformation, no chubby limbs, no oversized head
+[COMPOSITION]
+one single character prominently centered, entire body fully visible from head to toe, full-body view, character occupying the main central area, presented as one large decorative die-cut sticker, thick clean white sticker outline, no cropped body parts
+[POSE]
+dynamic and expressive action poses, varied lively body movements, magical action poses, jumping, spinning, floating, dancing, leaning dramatically, reaching outward, playful mid-air poses, energetic gestures, asymmetrical arm and leg positions, tilted body angles, flowing costume ribbons, dynamic silhouettes, each pose visually distinct and spontaneous, avoid stiff standing poses and repetitive poses
+[OUTFIT]
+elaborate magical girl / magical boy fantasy costume, whimsical magical transformation outfit, decorative short jacket, elegant puff sleeves, layered frills, oversized ribbons and bows, fitted waist, decorative shorts, star and heart motifs, delicate lace details, ornate trims, cute fantasy boots, charming magical accessories, unique and elaborate costume design
+[COLORING]
+soft pastel color palette, pastel pink, powder blue, pale lavender, mint green, butter yellow, flat pastel color fills, clean solid colors, uniform color blocks, no shading, no gradients, no cast shadows, no realistic lighting
+[STICKER DECORATIONS]
+magical wand stickers, miniature magic staffs, sparkling stars, cute hearts, crescent moons, tiny diamonds, magical sparkles, ribbons, bows, clouds, magical symbols, tiny face-only stickers of the same character in various expressions, scattered around the central character, varied sizes, individual thick white die-cut sticker outlines
+[OVERALL MOOD]
+adorable, kitschy, playful, whimsical, colorful, charming magical fantasy aesthetic, collectible sticker collage design`, tags:["세로 추천","마법 소녀","마법 소년","스티커"]},
+  {id:"prompt-015", title:"이 음율이 들리면 날 기억해줄래? 🎵", description:"", category:"prompt", image:"assets/images/PROMPT15.png", text:`[COMPOSITION]
+upper-body focused composition, medium close-up, character sitting on the wooden railing of a traditional Korean pavilion, both hands and the entire wooden wind instrument clearly visible, instrument prominently displayed in the foreground
+[POSE]
+actively playing a traditional Korean wooden flute, holding the flute horizontally with BOTH HANDS, left and right hands visibly gripping the instrument, fingers positioned over the finger holes, flute firmly placed against the lips, cheeks subtly engaged while blowing, unmistakable flute-playing posture, both hands occupied with the instrument, instrument extending visibly across the chest, do not hold unrelated objects, do not leave hands empty
+[INSTRUMENT]
+large traditional Korean bamboo daegeum flute, long cylindrical natural bamboo body, clearly visible bamboo nodes and natural wood grain, traditional handcrafted wooden instrument, prominent and unmistakable shape, held horizontally at the mouth, realistic instrument proportions, no metallic parts, no modern plastic
+[EXPRESSION]
+melancholic and vacant expression, hollow distant gaze, unfocused eyes, quiet sadness, emotionally detached expression
+[OUTFIT]
+elegant traditional Korean hanbok, refined jeogori, flowing wide sleeves, delicate traditional ornaments, graceful silk fabric
+[BACKGROUND]
+traditional Korean pavilion with wooden pillars and curved tiled roof, distant muted landscape
+[WIND EFFECTS]
+strong flowing breeze, delicate white snowflakes and flower petals swirling together through the air, petals and snow drifting across the foreground, wind blowing the hanbok sleeves and loose fabric
+[ATMOSPHERE]
+poetic melancholy, profound loneliness, quiet emptiness, wistful and ethereal atmosphere, muted colors, cinematic traditional oriental scenery`, tags:["가로 추천","동양풍","악기"]},
+  {id:"prompt-016", title:"자- 세상에서 자기가 제일 멋있다는 듯이 📷✨", description:"", category:"prompt", image:"assets/images/PROMPT16.png", text:`[COMPOSITION]
+wide horizontal composition, landscape orientation, stylish fashion editorial illustration, three-quarter body shot, character positioned slightly off-center, dynamic asymmetrical composition, playful graphic design elements, visually striking layout
+[POSE]
+sitting casually on the edge of a chair, leaning backward slightly, one arm resting loosely over the chair back, the other hand casually playing with a dangling accessory, relaxed confident posture, slightly tilted head, effortless playful attitude
+[OUTFIT]
+quirky kitschy street fashion, oversized black and white color-blocked cropped jacket, asymmetrical layered inner shirt, loose striped necktie, decorative safety pins, colorful enamel badges, playful graphic patches, layered belts, silver chain accessories, black fingerless gloves, unusual geometric accessories, vivid cobalt blue and bright yellow accents, fashionable but unconventional styling
+[ACCESSORIES]
+mismatched silver earrings, playful star-shaped accessories, small yellow charms, colorful plastic rings, decorative clips, quirky graphic motifs, subtle punk-inspired details
+[BACKGROUND]
+clean graphic studio background, bold geometric shapes, checkerboard patterns, scattered stars, playful doodles, abstract pop-art elements, contrasting black, white, vivid blue and yellow color palette
+[VISUAL STYLE]
+high-quality Japanese anime illustration, vivid crisp colors, polished semi-lineart, stylish fashion illustration, clean details, expressive composition, kitschy pop aesthetic`, tags:["가로 추천","펑키"]},
+  {id:"prompt-017", title:"어디까지 알아보고 오셨죠?", description:"프롬포트가 다소 깁니다", category:"prompt", image:"assets/images/PROMPT17.png", text:`[COMPOSITION]
+wide horizontal composition, landscape orientation, front-facing three-quarter view of an opened rectangular merchandise gift box, side-opening hinged packaging with the left flap opened outward, the entire inner box clearly visible, fixed and carefully organized merchandise layout, each item placed in a specific dedicated position, balanced spacing, no overlapping products
+[PACKAGE STRUCTURE]
+sturdy rectangular collectible merchandise box, side-opening design that opens horizontally from the left, NOT a top-opening box, NOT a plastic bag, wide rectangular interior with custom compartments and printed decorative lining, premium limited-edition character merchandise packaging
+[FIXED MERCHANDISE LAYOUT]
+LEFT SIDE: one tumbler placed vertically in a tall dedicated compartment, occupying the leftmost section, the center of the tumbler decorated with a cute chibi face sticker of the character
+UPPER CENTER: one slim silver floral metal bookmark placed vertically, decorated with delicate flowers and small dangling ornaments
+UPPER RIGHT CENTER: two separate portrait-oriented photo cards placed side by side, both featuring the character in normal body proportions, first card showing a V-sign pose, second card showing a cheek-poking pose
+CENTER LOWER: one full-body chibi acrylic keyring, placed vertically beneath the bookmark, with a visible metal ring and attachment
+LOWER RIGHT: one horizontally oriented postcard featuring the character in normal body proportions, full-body illustration in a unique kitschy outfit
+[TUMBLER DESIGN]
+character-themed tumbler, cute chibi face illustration displayed as a centered sticker, clean and attractive merchandise design
+[KEYRING DESIGN]
+full-body chibi character illustration, clearly exaggerated small chibi proportions, cute acrylic charm, decorative metal attachment
+[PHOTO CARD DESIGN]
+two distinct individual portrait photo cards, normal character proportions, first illustration making a V-sign, second illustration poking one cheek with a finger, coordinated card borders and small decorative graphic accents
+[POSTCARD DESIGN]
+one horizontal postcard, normal character proportions, full-body character illustration, fashionable kitschy styling, charming graphic composition, decorative typography and small illustrations
+[BOOKMARK DESIGN]
+slender silver metal bookmark, delicate floral ornaments, tiny decorative charms, elegant metallic finish, intricate but refined detailing
+[DECORATIVE PACKAGING]
+cute and tasteful kitschy packaging design, small stars, tiny hearts, flower motifs, ribbons, scattered sparkles, miniature sticker graphics, playful patterned borders, subtle checkerboard accents, tiny decorative labels and ornamental typography, coordinated colors, decorations concentrated around the edges and empty spaces, not excessive, merchandise remains the main focus
+[BACKGROUND]
+custom printed inner box lining, soft coordinated pastel colors with a few vivid accent colors, charming collectible gift-box aesthetic, neat and polished presentation
+[VISUAL STYLE]
+high-quality Japanese anime merchandise illustration, professional product packaging mockup, crisp clean details, polished product presentation, cute kitschy graphic design, harmonious composition, carefully arranged collectible goods, visually appealing and uncluttered`, tags:["가로 추천","굿즈"]},
+  {id:"prompt-018", title:"알아서 좀 가져가면 안되니", description:"", category:"prompt", image:"assets/images/PROMPT18.PNG", text:`[COMPOSITION]
+single character, full-body illustration, entire body visible, sitting lazily on a Christmas sleigh, cinematic wide composition
+[POSE]
+sitting deeply relaxed in the sleigh, legs casually crossed, leaning back with a completely careless posture, one hand loosely holding a lit cigarette near the mouth, the other arm resting casually on the sleigh
+[OUTFIT]
+disheveled and loosely worn Santa Claus outfit, vivid red Santa clothing with soft white fur trim, traditional Santa coat worn almost completely unbuttoned and loosely hanging open, deliberately sloppy and rebellious styling
+for female characters: wide open neckline, exposed collarbones, visible cleavage, loosely draped Santa coat revealing the upper chest
+for male characters: deeply unbuttoned Santa coat, exposed upper chest and collarbones, loosely hanging lapels
+messy Santa hat tilted casually on the head, carelessly styled holiday outfit
+[EXPRESSION]
+extremely bored and apathetic expression, half-lidded languid eyes, tired and indifferent gaze, the look of someone who cannot be bothered with anything
+[PROPS]
+enormous red Santa gift sack placed beside the character on the sleigh, oversized bulging fabric sack filled with presents, cigarette smoke drifting lazily around the body, thin trails of smoke floating through the air
+[BACKGROUND]
+beautiful enormous luminous full moon dominating the night sky, deep violet and muted blue atmospheric clouds, dreamy midnight sky, subtle stars scattered across the sky
+[LIGHTING]
+beautiful cool moonlight falling directly across the face, softly illuminating facial features, pale silver-blue highlights on hair and clothes, gentle moonlit rim lighting, subtle contrast between the cool moonlight and the vivid red Santa outfit
+[ATMOSPHERE]
+mysterious dreamy Christmas night, surreal and slightly decadent atmosphere, rebellious holiday aesthetic, lazy midnight solitude, beautiful ethereal moonlight, cinematic and atmospheric scenery
+[VISUAL STYLE]
+highly detailed anime illustration, luminous colors, delicate lighting, rich atmospheric depth, beautiful color contrast, polished illustration`, tags:["가로 추천","불량 산타","담배"]},
+  {id:"prompt-019", title:"숨, 쉬고 싶어?", description:"", category:"prompt", image:"assets/images/PROMPT19.png", text:`[COMPOSITION]
+single character, full-body illustration, slightly low camera angle, dramatic perspective, character positioned low in the frame, looking upward toward someone standing in front of them, one additional hand entering the frame from outside, strong visual focus on the character's face, neck and upper body
+[OUTFIT]
+revealing elegant maid outfit, fitted black and white maid dress, tight corset-style bodice accentuating the waist and bust, deep neckline, exposed shoulders, open cutout details around the waist and sides, short frilled skirt, delicate white lace trim, black thigh-high stockings with garter straps, small maid headpiece, decorative ribbons and bows, slightly disheveled clothing
+[POSE]
+kneeling on the floor with knees spread apart, upper body instinctively recoiling backward from the pressure, shoulders raised and tense, one hand desperately clutching the wrist gripping their throat, the other hand bracing against their own thigh, head tilted slightly backward
+[INTERACTION]
+a large hand entering from outside the frame, tightly gripping and forcefully squeezing the character's throat, fingers firmly pressing into the soft flesh on both sides of the neck, clearly visible indentations where each finger presses into the skin, visibly compressed and displaced neck flesh, skin and soft tissue bulging slightly around the fingers, deep pressure marks beneath the fingertips, thumb firmly pressing into the side of the throat, realistic skin deformation under the grip, strong contrast between the gripping hand and compressed neck, no visible second character
+[EXPRESSION]
+severely strained expression, face flushed deep red from intense distress, noticeably reddened cheeks and ears, mouth wide open in a desperate attempt to gasp for air, lips trembling, brows tightly knitted, eyes watering with tears, strained unfocused gaze looking upward, tense facial muscles, visibly struggling to breathe, desperate breathless expression
+[DETAILS]
+visible tension in the neck muscles, flushed reddish skin around the compressed throat, subtle creases and folds in the skin caused by the pressure, strained posture, trembling hands
+[BACKGROUND]
+dimly lit luxurious room, dark wooden floor, elegant interior, soft shadows, subtle decorative details, uncluttered background
+[LIGHTING]
+dramatic warm lighting, soft highlights along the character's face and exposed skin, gentle shadows beneath the chin, cinematic contrast
+[ATMOSPHERE]
+intense dramatic tension, provocative composition, power imbalance, dark intimate atmosphere, alluring yet unsettling mood
+[VISUAL STYLE]
+exquisite anime illustration, refined linework, delicate shading, detailed fabric textures, beautiful anatomy, expressive eyes, polished rendering, cinematic composition`, tags:["세로 추천","불미","강압"]},
+  {id:"prompt-020", title:"무슨 맛이 좋아? (SWEETY ver)", description:"", category:"prompt", image:"assets/images/PROMPT20.png", text:`[COMPOSITION]
+fashion editorial poster, full-body character as the central focus, sophisticated magazine cover layout, elegant yet playful pose, dynamic composition, character prominently separated from the background
+[OUTFIT]
+high-fashion strawberry dessert inspired magical girl costume, soft strawberry pink and creamy white color scheme, fitted sweetheart neckline mini dress, sculpted corset-inspired bodice, delicate whipped-cream-like white ruffle trim, short voluminous layered bubble skirt resembling a strawberry cream cake, translucent pale pink puff sleeves, glossy strawberry-shaped waist ornament, tiny strawberry embroidery, delicate satin ribbons, pearl embellishments, sheer white thigh-high stockings with tiny strawberry motifs, elegant pink platform Mary Jane shoes, refined dessert-inspired styling, beautifully structured silhouette
+[ACCESSORIES]
+magical wand topped with a glossy strawberry-shaped crystal, translucent pink heart gemstone, tiny candy charms, delicate pearl accessories, miniature wrapped sweets, strawberry-shaped earrings
+[BACKGROUND]
+luxurious kitschy strawberry candy editorial backdrop, oversized glossy strawberries, sculptural whipped cream decorations, giant pink and white spiral lollipops, translucent hard candies, floating strawberry gummies, pastel candy spheres, strawberry milk splashes, decorative candy wrappers, piped cream swirls, pink and white checkerboard patterns, large bold typography spelling "SWEETY", smaller editorial captions and decorative graphic typography, carefully arranged magazine layout
+[CHARACTER OUTLINE]
+crisp thick white sticker-like outline surrounding the entire character silhouette, clean continuous white border, clearly separating the character from the background, subtle white outer glow, polished cutout effect, precise contour around hair, clothing and accessories
+[GRAPHIC DESIGN]
+high-end fashion magazine editorial, playful strawberry dessert campaign, oversized glossy typography, small decorative labels, editorial text placements, subtle halftone textures, tiny strawberry icons, clean graphic frames, balanced negative space, sophisticated commercial poster design
+[COLOR PALETTE]
+strawberry pink, whipped cream white, vivid strawberry red, pale blush pink, soft vanilla cream
+[LIGHTING]
+bright commercial studio lighting, glossy highlights, soft diffused shadows, luminous candy-like reflections, delicate highlights on satin and translucent fabrics
+[ATMOSPHERE]
+sweet, fashionable, playful, luxurious candy advertisement, dreamy strawberry cream fantasy, sugary and charming
+[VISUAL STYLE]
+exquisite anime fashion illustration, polished magazine campaign aesthetic, retro Japanese pop art, crisp graphic composition, glossy textures, vibrant pastel rendering, professional editorial poster`, tags:["세로 추천","화보","달달"]},
+  {id:"prompt-021", title:"무슨 맛이 좋아? (SALTY ver)", description:"", category:"prompt", image:"assets/images/PROMPT21.png", text:`[COMPOSITION]
+fashion editorial poster, full-body character as the central focus, sophisticated fantasy magazine cover layout, elegant dynamic pose, holding a magical wand prominently in one hand, flowing cape creating a dramatic silhouette, character prominently separated from the background
+[OUTFIT]
+high-fashion sea salt inspired magical boy costume, icy blue, pure white and metallic silver color scheme, fitted white military-inspired magical jacket with elaborate silver embroidery, high collar, decorative crystalline buttons, asymmetrical shoulder cape with translucent pale blue lining, elegant layered white waistcoat, fitted inner shirt with an open collar, high-waisted tailored wide-leg trousers, ornate silver waist harness, translucent flowing fabric panels attached to the waist, delicate snowflake-like lace patterns, crystal embellishments, silver chains, knee-high white boots with metallic details, sophisticated magical prince silhouette
+[ACCESSORIES]
+ornate magical wand with a large floating translucent blue crystal at its tip, intricate silver filigree around the wand, suspended miniature salt crystals, glowing celestial orb, silver star-shaped earrings, crystal pendant, magical rings, delicate metallic charms
+[BACKGROUND]
+kitsch oceanic magical wonderland, enormous translucent salt crystals, floating crystalline stars, oversized pretzels, sparkling salt flakes suspended in the air, magical circular runes beneath the character's feet, swirling pale blue magical currents, luminous ocean waves, floating glass spheres, sparkling sea foam, icy blue and white checkerboard patterns, large bold typography spelling "SALTY", smaller editorial captions and decorative graphic typography
+[MAGICAL EFFECTS]
+glowing pale blue magical circles, floating salt crystals orbiting the wand, shimmering crystalline particles, translucent magical ribbons, delicate silver sparks, luminous magical energy spiraling around the character
+[CHARACTER OUTLINE]
+crisp thick white sticker-like outline surrounding the entire character silhouette, clean continuous white border, clearly separating the character from the background, subtle white outer glow, polished cutout effect, precise contour around hair, clothing, cape and accessories
+[GRAPHIC DESIGN]
+high-end magical boy fashion editorial, fantasy magazine campaign, oversized glossy typography, small decorative labels, editorial text placements, subtle halftone textures, salt crystal graphic motifs, clean geometric frames, balanced negative space, sophisticated commercial poster design
+[COLOR PALETTE]
+icy blue, cobalt blue, pure white, metallic silver, pale aqua, deep navy
+[LIGHTING]
+bright cool-toned commercial studio lighting, luminous magical highlights, crystalline reflections, soft diffused shadows, shimmering silver accents
+[ATMOSPHERE]
+mysterious, refreshing, elegant, magical, whimsical oceanic fantasy
+[VISUAL STYLE]
+exquisite anime illustration, elaborate magical character design, polished fashion magazine campaign, retro Japanese pop art, intricate fantasy costume details, glossy crystal rendering, professional editorial poster`, tags:["세로 추천","화보","짭잘"]},
+  {id:"prompt-022", title:"무슨 맛이 좋아? (BITTER ver)", description:"", category:"prompt", image:"assets/images/PROMPT22.png", text:`[COMPOSITION]
+fashion editorial poster, full-body character as the central focus, sophisticated luxury magazine cover layout, elegant confident pose, graceful posture, dramatic yet balanced composition, character prominently separated from the background
+[OUTFIT]
+high-fashion dark chocolate inspired magical girl costume, rich espresso brown and deep cocoa color scheme, fitted off-shoulder mini dress, structured corset bodice with delicate sweetheart neckline, sculptural asymmetrical mini skirt resembling flowing melted chocolate, layered dark satin fabric, delicate black lace inserts, translucent cocoa-brown puff sleeves, glossy chocolate-like waist ornament, tiny golden embellishments, delicate ribbon details, fine antique gold embroidery, sheer dark brown thigh-high stockings, elegant chocolate brown platform heels, sophisticated luxurious silhouette
+[ACCESSORIES]
+ornate golden magical wand topped with a dark chocolate gemstone, miniature espresso cup charm, cocoa bean earrings, delicate gold chains, glossy chocolate truffle ornaments, tiny crystal droplets
+[BACKGROUND]
+luxurious dark chocolate editorial backdrop, oversized broken dark chocolate bars, flowing melted chocolate ribbons, sculptural chocolate curls, glossy cocoa butter swirls, floating cocoa beans, miniature chocolate truffles, espresso splashes, scattered cocoa powder, golden sugar crystals, dark brown and cream checkerboard patterns, large bold typography spelling "BITTER", smaller elegant editorial captions and decorative graphic typography, carefully arranged luxury magazine layout
+[CHARACTER OUTLINE]
+crisp thick white sticker-like outline surrounding the entire character silhouette, clean continuous white border, clearly separating the character from the dark background, subtle white outer glow, polished cutout effect, precise contour around hair, clothing and accessories
+[GRAPHIC DESIGN]
+luxury chocolate fashion campaign, sophisticated editorial typography, oversized elegant lettering, small gold decorative labels, subtle halftone textures, chocolate-inspired graphic motifs, refined magazine layout, delicate gold framing elements, balanced negative space, premium commercial poster design
+[COLOR PALETTE]
+dark cocoa brown, espresso black, bittersweet chocolate, muted caramel, antique gold, ivory cream
+[LIGHTING]
+dramatic luxury studio lighting, rich glossy highlights, warm golden reflections, soft directional shadows, subtle highlights on chocolate-like surfaces and satin fabric
+[ATMOSPHERE]
+bittersweet, sophisticated, mysterious, elegant, indulgent luxury, dark chocolate fantasy
+[VISUAL STYLE]
+exquisite anime fashion illustration, high-end luxury magazine campaign, refined retro pop art, intricate fabric rendering, glossy chocolate textures, elegant graphic composition, polished commercial editorial poster`, tags:["세로 추천","화보","쓴"]},
+  {id:"prompt-023", title:"무슨 맛이 좋아? (SOUR ver)", description:"", category:"prompt", image:"assets/images/PROMPT23.png", text:`[COMPOSITION]
+fashion editorial poster, full-body character as the central focus, refreshing contemporary fashion magazine cover layout, lively casual pose, playful body language, dynamic yet sophisticated composition, holding an ornate magical wand prominently in one hand, character prominently separated from the background
+[OUTFIT]
+high-fashion citrus soda inspired magical boy costume, bright lemon yellow and vivid lime green color scheme, cropped sporty magical jacket with elegant gold piping, decorative high collar, asymmetrical short cape with translucent lime green lining, fitted white waistcoat with ornamental buttons, high-waisted tailored trousers, contrasting lime green side panels, asymmetrical waist belt, translucent lemon-yellow fabric sash, elaborate gold buckles, tiny citrus embroidery, star-shaped shoulder ornaments, white gloves with lime green accents, stylish white ankle boots with golden details, youthful and flamboyant magical prince silhouette
+[ACCESSORIES]
+ornate magical wand topped with a large glowing lemon-shaped crystal, delicate golden filigree wand handle, floating miniature citrus slices, translucent green gemstone, celestial pocket watch, tiny star charms, decorative magical rings, miniature soda bottle charm
+[BACKGROUND]
+kitsch citrus magical wonderland, enormous floating lemon and lime slices, oversized translucent yellow crystals, floating citrus candies, giant striped drinking straws, fizzy soda bubbles, sparkling juice splashes, floating magical playing cards, geometric magical portals, luminous lemon-yellow magical circles, yellow and lime green checkerboard patterns, large bold typography spelling "SOUR", smaller playful editorial captions and decorative graphic typography, carefully arranged magazine layout
+[MAGICAL EFFECTS]
+glowing lemon-yellow magical circles, floating citrus slices orbiting the wand, sparkling lime-green magical particles, translucent magical ribbons, luminous soda bubbles, swirling trails of golden magical energy, tiny glowing stars
+[CHARACTER OUTLINE]
+crisp thick white sticker-like outline surrounding the entire character silhouette, clean continuous white border, clearly separating the character from the background, subtle white outer glow, polished cutout effect, precise contour around hair, clothing, cape and accessories
+[GRAPHIC DESIGN]
+high-end magical boy fashion editorial, playful citrus fantasy campaign, oversized glossy typography, small decorative labels, editorial text placements, subtle halftone textures, citrus graphic motifs, clean geometric frames, balanced negative space, sophisticated commercial poster design
+[COLOR PALETTE]
+lemon yellow, lime green, milky white, vivid citrus green, pale gold, soft silver
+[LIGHTING]
+bright commercial studio lighting, vivid luminous highlights, sparkling reflections on translucent materials, soft diffused shadows, glowing magical effects
+[ATMOSPHERE]
+cheerful, mischievous, refreshing, whimsical, energetic magical fantasy
+[VISUAL STYLE]
+exquisite anime illustration, elaborate magical character design, polished fashion magazine campaign, retro Japanese pop art, intricate fantasy costume details, glossy candy textures, vibrant citrus rendering, professional editorial poster`, tags:["세로 추천","화보","신"]},
+  {id:"prompt-024", title:"무슨 맛이 좋아? (SPICY ver)", description:"", category:"prompt", image:"assets/images/PROMPT24.png", text:`[COMPOSITION]
+fashion editorial poster, full-body character as the central focus, bold high-fashion magazine cover layout, confident and energetic pose, dynamic flowing silhouette, dramatic perspective, character prominently separated from the background
+[OUTFIT]
+high-fashion spicy pepper inspired magical girl costume, vivid scarlet red and fiery orange color scheme, fitted red mini dress with a sculpted corset bodice, sharp asymmetrical neckline, dramatic off-shoulder sleeve design, layered short skirt with flowing flame-shaped fabric panels, glossy red satin and patent leather accents, translucent orange fabric inserts, decorative chili pepper shaped waist ornament, tiny flame embroidery, bold ribbon details, delicate metallic gold accents, sheer black thigh-high stockings, striking red platform boots, dramatic and stylish silhouette
+[ACCESSORIES]
+magical wand topped with a glowing red crystal, flame-shaped earrings, glossy red gemstone jewelry, miniature hot sauce bottle charm, tiny chili pepper ornaments, metallic gold accessories
+[BACKGROUND]
+luxurious kitschy spicy candy editorial backdrop, oversized glossy red chili peppers, sculptural swirling flames, floating hot sauce droplets, vivid red and orange candy spheres, spicy sauce splashes, scattered pepper seeds, oversized red lollipops, dynamic flame-shaped ribbons, red and orange checkerboard patterns, large bold typography spelling "SPICY", smaller energetic editorial captions and decorative graphic typography, carefully arranged magazine layout
+[MAGICAL EFFECTS]
+glowing red magical circles, swirling flame-shaped magical energy, floating chili pepper charms, sparkling orange magical particles, luminous red crystal fragments, fiery ribbons spiraling around the character
+[CHARACTER OUTLINE]
+crisp thick white sticker-like outline surrounding the entire character silhouette, clean continuous white border, clearly separating the character from the background, subtle white outer glow, polished cutout effect, precise contour around hair, clothing and accessories
+[GRAPHIC DESIGN]
+bold high-fashion editorial campaign, energetic pop-art typography, oversized lettering, small decorative labels, editorial text placements, subtle halftone textures, flame-inspired graphic motifs, dynamic graphic frames, balanced negative space, sophisticated commercial poster design
+[COLOR PALETTE]
+scarlet red, vivid orange, tomato red, warm cream, golden yellow, touches of deep burgundy
+[LIGHTING]
+dramatic commercial studio lighting, vivid warm highlights, glossy reflections on patent leather and satin, dynamic shadows, luminous orange and red reflections
+[ATMOSPHERE]
+fiery, daring, energetic, mischievous, bold, intense spicy fantasy
+[VISUAL STYLE]
+exquisite anime fashion illustration, polished magazine campaign aesthetic, retro Japanese pop art, crisp graphic composition, glossy textures, vibrant saturated rendering, professional editorial poster`, tags:["세로 추천","화보","매운"]},
+  {id:"prompt-025", title:"야, 안놔?", description:"", category:"prompt", image:"assets/images/PROMPT25.jpg", text:`[COMPOSITION]
+solo, high-angle shot, overhead three-quarter view, camera positioned above the character, looking diagonally downward, steep downward perspective, dynamic diagonal composition, character's head positioned toward the upper-left of the frame, body extending diagonally toward the lower-right, face tilted upward toward the camera, both upper body and bent knees visible, close perspective, an unseen person's arm and hand entering from the right edge of the frame
+[OUTFIT]
+elegant formal suit, neatly tailored suit jacket, fitted formal trousers
+[POSE]
+kneeling on both knees on the floor, both arms tightly bound together behind the back with thick rope, wrists secured firmly, shoulders pulled backward,
+an unseen person's hand gripping an extremely thick handful of hair in a tightly clenched fist, fingers deeply buried in the hair and gripping firmly right against the scalp, palm pressed close to the back of the head, hair firmly trapped between the fingers, an extremely tight and forceful grip,
+the hand suddenly yanking the hair backward with a sharp, violent jerk, head abruptly pulled far backward, upper body sharply thrown backward in reaction to the sudden force, torso dramatically arched backward, shoulders jerked backward, chest pushed upward, entire upper body visibly recoiling from the pull, knees remaining planted on the floor
+[EXPRESSION]
+extremely startled and flustered expression, eyes widened in sudden shock, eyebrows raised sharply, visibly startled gaze directed upward toward the camera, mouth falling open in surprise, flushed cheeks, caught completely off guard
+[HAIR]
+extremely messy and disheveled hair, violently tousled strands, hair scattered in different directions, hair pulled taut from the scalp toward the gripping fist, loose strands flying outward from the sudden yank, severely disturbed hairstyle
+[MOTION]
+sudden forceful backward yank, abrupt jerking movement, strong directional motion, pronounced backward recoil, visible tension in the pulled hair, dynamic motion lines emphasizing the instant of being sharply pulled, exaggerated sense of sudden impact
+[BACKGROUND]
+dimly lit indoor setting, dark understated surroundings, visible floor beneath the kneeling character, subtle shadows
+[STYLE]
+dramatic action illustration, cinematic lighting, strong perspective, detailed anime illustration`, tags:["세로 추천","묶음","밧줄"]},
+  {id:"prompt-026", title:"현재 업데이트 중이니 전원을 꺼주시길 바랍니다 - ⭐", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT26.jpg", text:`[COMPOSITION]
+entire image designed as a cute computer desktop screen, full-screen desktop interface illustration, wide horizontal composition, clean and well-organized layout, cohesive desktop wallpaper design
+[MAIN CHARACTER]
+one normal-proportioned character sitting casually in the background, nearly full-body visible, relaxed seated posture, positioned slightly toward the center, naturally integrated into the desktop wallpaper, not inside a separate window
+[CHIBI CHARACTERS]
+2-3 extremely tiny chibi versions of the same character, gathered along the bottom of the screen, each carrying oversized folders, documents and file icons on top of their heads, busily walking from one side to another, moving files around and organizing the desktop, tiny energetic poses, adorable hardworking expressions, clearly distinguishable individual chibi figures
+[DESKTOP INTERFACE]
+multiple floating application windows and interface panels scattered across the upper and middle portions of the screen, cute application shortcuts, folder icons, document previews, small file thumbnails, floating notification windows, rounded interface panels, miniature toolbar elements, neatly arranged desktop shortcuts, playful overlapping windows, small cursor icon
+[INTERACTION & DETAILS]
+chibi characters physically carrying and transporting desktop files, oversized icons balanced on their heads, some folders stacked in small piles, application windows floating above and around the seated character, visual connection between the desktop interface and the characters
+[COLOR & STYLE]
+clean white and pastel-colored desktop design, soft sky blue, pale lavender, light gray and subtle pink accents, minimal yet playful graphic design, cute polished anime illustration, crisp UI details, balanced spacing, charming digital workspace aesthetic`, tags:["가로 추천","컴퓨터","파일"]},
+  {id:"prompt-027", title:"책장 속의 작은 마을🏘️", description:"의상이 지정되어 있지 않습니다.", category:"prompt", image:"assets/images/PROMPT27.jpg", text:`[COMPOSITION]
+wide horizontal illustration, a large wooden bookshelf viewed from the front, multiple bookshelf compartments visible, a whimsical miniature village built inside the shelves, one character peeking over the top edge of the bookshelf and looking down at the tiny village
+[ORIGINAL CHARACTER]
+one original character from the prompt, face and hands visible above the bookshelf, leaning over the top edge and curiously observing the miniature village below, natural relaxed pose, preserve the original character's appearance
+[BOOK VILLAGE]
+a charming miniature village built entirely from books, stacked books forming house walls, overlapping hardcover books forming roofs, open books used as doors and windows, colorful book spines forming decorative walls, tiny balconies, cozy little rooms hidden between books
+[STRUCTURES]
+tiny ladders connecting different bookshelf compartments, rope bridges between book houses, miniature staircases, small platforms and balconies, little slides, bridges made from bookmarks
+[CHIBI CHARACTERS]
+many tiny simple chibi figures living throughout the book village, minimal generic designs unrelated to the original character's appearance, tiny black dot eyes, simple facial features, small rounded bodies, clear silhouettes, neat proportions, individually distinguishable poses, simple but well-defined shapes, small yet clearly recognizable, not overly deformed, not blurry or melted together, reading, sleeping, climbing ladders, peeking through book windows, chatting on balconies and having tiny tea parties
+[DECORATIONS]
+tiny glowing lamps, miniature flower pots, cushions, little mailboxes, hanging bookmarks, tiny teacups, miniature furniture, warm window lights, small curtains, decorative garlands and little personal belongings
+[BACKGROUND]
+cozy wooden bookshelf filled with colorful books, every compartment containing miniature houses and tiny activities, warm ambient lighting, subtle floating dust particles, magical hidden-world atmosphere
+[COLOR PALETTE]
+warm wooden brown, cream, muted pastel colors, dusty blue, soft red, sage green, warm golden light
+[ATMOSPHERE]
+magical secret village, cozy miniature fantasy world, playful and whimsical, heartwarming storybook atmosphere
+[VISUAL STYLE]
+exquisite anime illustration, adorable small chibi figures, detailed miniature diorama aesthetic, polished delicate semi-lineart, intricate tiny props and architecture, charming storybook illustration`, tags:["가로 추천","소인국","마을","책장"]},
   {id:"prompt-028", title:"프롬프트 이름", description:"", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
 ]
 
