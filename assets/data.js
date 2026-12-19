@@ -19,7 +19,7 @@ const SITE_DATA = {
     dogImage: "",
     xUrl: "https://x.com/BeaK_SeoL123",
     spinUrl: "https://spin-spin.com/BeaK_SeoL123?v=1797684357157",
-    bannerImage: "assets/images/BKSL1.png",
+    bannerImage: "assets/images/백설TS베너.png",
     bgm: "assets/music/BGM.mp3",
     fortunes: [
       "오늘은 괜히 마음에 드는 걸 골라도 되는 날이에요.",
