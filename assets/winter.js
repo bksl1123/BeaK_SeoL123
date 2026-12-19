@@ -25,6 +25,13 @@
     introImage.style.display = '';
   }
 
+  // Main banner image: load the path set in data.js.
+  const heroBanner = $('.hero-photo-image');
+  if (heroBanner && data.owner?.bannerImage) {
+    heroBanner.src = imagePath(data.owner.bannerImage);
+    heroBanner.style.display = '';
+  }
+
   const xLink = $('#xLink'), spinLink = $('#spinLink');
   xLink.href = data.owner?.xUrl || '#';
   spinLink.href = data.owner?.spinUrl || '#';
@@ -73,7 +80,6 @@
         [c.name, c.type, ...(c.tags || [])].join(' ').toLocaleLowerCase().includes(term));
 
     characterCount.textContent = `${list.length} / ${(data.characters || []).length} CHARACTERS`;
-
     characterRoot.innerHTML = list.map((c, index) => `
       <article class="character-card">
         <div class="character-photo">${c.image ? `<img src="${escapeHTML(imagePath(c.image))}" alt="${escapeHTML(c.name || '캐릭터 이미지')}" loading="lazy" onerror="this.remove()">` : ''}</div>
@@ -111,7 +117,6 @@
 
   // Friends and pairs.
   const friends = (data.friends || []).filter(friend => !/^친구 이름\s*0?\d*$/i.test(friend.name || ''));
-
   $('#friendsList').innerHTML = friends.map((friend, index) => `
     <a class="friend-card" href="${escapeHTML(friend.url || '#')}" ${friend.url ? 'target="_blank" rel="noopener noreferrer"' : ''}>
       <div class="friend-photo">${friend.image ? `<img src="${escapeHTML(imagePath(friend.image))}" alt="${escapeHTML(friend.name || '친구 이미지')}" loading="lazy" onerror="this.remove()">` : '❄'}</div>
@@ -136,7 +141,6 @@
   const promptSearch = $('#promptSearch');
   let promptFilter = 'all';
   let activePrompt = null;
-
   const modal = $('#promptModal');
   const modalTitle = $('#modalTitle');
   const modalCategory = $('#modalCategory');
@@ -175,7 +179,6 @@
     modalImage.innerHTML = item.image
       ? `<img src="${escapeHTML(imagePath(item.image))}" alt="${escapeHTML(item.title || '프롬프트 이미지')}">`
       : '<div class="empty-state">이미지가 등록되지 않았습니다.</div>';
-
     modalGallery.innerHTML = '';
     (item.gallery || []).forEach((src, index) => {
       const image = document.createElement('img');
@@ -188,7 +191,6 @@
       });
       modalGallery.appendChild(image);
     });
-
     modalDescription.textContent = item.description || '';
     modalDescription.hidden = !item.description;
 
@@ -265,7 +267,6 @@
       audioStatus.textContent = 'TRACK FILE NOT FOUND';
       playButton.disabled = true;
     });
-
     playButton.addEventListener('click', async () => {
       if (audio.paused) {
         try {
@@ -298,7 +299,6 @@
       const now = performance.now();
       if (now - last < 75) return;
       last = now;
-
       const sprite = document.createElement('span');
       sprite.className = 'cursor-sprite';
       sprite.textContent = symbols[Math.floor(Math.random() * symbols.length)];
@@ -307,7 +307,6 @@
       sprite.style.setProperty('--drift', `${Math.round((Math.random() - .5) * 60)}px`);
       sprite.style.setProperty('--turn', `${Math.round((Math.random() - .5) * 100)}deg`);
       sprite.style.fontSize = `${15 + Math.random() * 10}px`;
-
       document.body.appendChild(sprite);
       sprite.addEventListener('animationend', () => sprite.remove(), { once: true });
     }, { passive: true });
