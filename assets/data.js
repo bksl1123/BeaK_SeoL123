@@ -62,6 +62,8 @@ const SITE_DATA = {
     {name:"RIEN", note:"⭐", image:"assets/images/백설리엔1.png", url:"https://reinend.vercel.app/"},
     {name:"CORTISOL", note:"⭐", image:"assets/images/백설티솔1.png", url:"https://c0rt1s0ll.github.io/c0RT1S0ll_/"},
     {name:"유한", note:"⭐", image:"assets/images/백설유한1.png", url:"https://defined.luv3r.me/"},
+    {name:"달님", note:"⭐", image:"assets/images/백설달님1.png", url:"https://dallune1125.luv3r.me/"},
+    {name:"청윤", note:"⭐", image:"assets/images/백설청윤1.png", url:"https://yoon.luv3r.me/"},
   ],
 
   characters: [
