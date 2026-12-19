@@ -12,6 +12,95 @@
   $('#ownerName').textContent = data.owner?.name || 'BEAK SEOL';
   $('#ownerLikes').textContent = (data.owner?.likes || []).join(' · ') || '—';
   $('#ownerDislikes').textContent = (data.owner?.dislikes || []).join(' · ') || '—';
+
+  // Owner profile image.
+  if (data.owner?.profileImage) {
+    const profileImage = document.createElement('img');
+    profileImage.className = 'owner-profile-image';
+    profileImage.src = imagePath(data.owner.profileImage);
+    profileImage.alt = '프로필 이미지';
+    profileImage.loading = 'lazy';
+    profileImage.onerror = () => profileImage.remove();
+
+    const ownerName = $('#ownerName');
+    if (ownerName) {
+      ownerName.insertAdjacentElement('beforebegin', profileImage);
+    }
+  }
+
+  // Transparent image beside the introduction.
+  if (data.owner?.introImage) {
+    const intro = $('#profileIntro');
+
+    if (intro) {
+      const introWrap = document.createElement('div');
+      introWrap.className = 'owner-intro-with-image';
+
+      const introImage = document.createElement('img');
+      introImage.className = 'owner-intro-image';
+      introImage.src = imagePath(data.owner.introImage);
+      introImage.alt = '소개 이미지';
+      introImage.loading = 'lazy';
+      introImage.onerror = () => introImage.remove();
+
+      intro.parentNode.insertBefore(introWrap, intro);
+      introWrap.appendChild(intro);
+      introWrap.appendChild(introImage);
+    }
+  }
+
+  // Owner image styles.
+  const ownerImageStyle = document.createElement('style');
+  ownerImageStyle.textContent = `
+    .owner-profile-image {
+      display: block;
+      width: 112px;
+      height: 112px;
+      object-fit: cover;
+      border-radius: 50%;
+      margin: 0 0 16px;
+    }
+
+    .owner-intro-with-image {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      width: 100%;
+    }
+
+    .owner-intro-with-image #profileIntro {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .owner-intro-image {
+      display: block;
+      flex: 0 0 auto;
+      width: 150px;
+      max-width: 35%;
+      height: auto;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    @media (max-width: 600px) {
+      .owner-intro-with-image {
+        gap: 12px;
+      }
+
+      .owner-intro-image {
+        width: 100px;
+      }
+
+      .owner-profile-image {
+        width: 88px;
+        height: 88px;
+      }
+    }
+  `;
+  document.head.appendChild(ownerImageStyle);
+
   const xLink = $('#xLink'), spinLink = $('#spinLink');
   xLink.href = data.owner?.xUrl || '#';
   spinLink.href = data.owner?.spinUrl || '#';
