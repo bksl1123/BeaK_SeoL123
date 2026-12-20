@@ -64,6 +64,8 @@ const SITE_DATA = {
     {name:"유한", note:"⭐", image:"assets/images/백설유한1.png", url:"https://defined.luv3r.me/"},
     {name:"달님", note:"⭐", image:"assets/images/백설달님1.png", url:"https://dallune1125.luv3r.me/"},
     {name:"청윤", note:"⭐", image:"assets/images/백설청윤1.png", url:"https://yoon.luv3r.me/"},
+    {name:"UPA", note:"⭐", image:"assets/images/백설우파1.png", url:"https://drowned-light-archive.lovable.app/"},
+    {name:"먐미", note:"⭐", image:"assets/images/백설먐1.png", url:"https://myammi.luv3r.me/"},
   ],
 
   characters: [
@@ -663,7 +665,7 @@ romantic fantasy pirate attire, loose ivory shirt with an open collar, deep ocea
 wooden pirate ship deck, brilliant turquoise ocean stretching toward the horizon, crystal-clear sparkling waves, vivid cerulean sky, fluffy white clouds, distant tropical islands, fluttering sails and ropes, sunlight filtering through the glass bottle, scattered golden reflections, gentle sea breeze
 
 [ATMOSPHERE]
-dreamlike maritime adventure, sun-drenched summer afternoon, carefree romantic atmosphere, vivid turquoise and aquamarine palette, warm golden sunlight, sparkling highlights, whimsical storybook aesthetic`, tags:["해적"]},
+dreamlike maritime adventure, sun-drenched summer afternoon, carefree romantic atmosphere, vivid turquoise and aquamarine palette, warm golden sunlight, sparkling highlights, whimsical storybook aesthetic`, tags:["가로 추천", "해적"]},
   {id:"prompt-029", title:"내일의 파도는 평화롭길. (NAVY ver)", description:"", category:"prompt", image:"assets/images/PROMPT29.png", text:`[POSE]
 leaning over an elegant wooden navigation table, one hand resting beside an unfolded antique nautical chart, the other holding a delicate brass compass, tracing a route across the map with one finger, slightly leaning forward, gaze focused on the chart, composed and thoughtful posture
 
@@ -677,7 +679,7 @@ elegant ivory-white naval officer uniform, refined deep navy accents, intricate 
 open navigation deck of a majestic white naval sailing ship, expansive panoramic view of brilliant sapphire and turquoise ocean, clear luminous blue sky, soft drifting white clouds, enormous white sails glowing in sunlight, antique brass telescope, compass and navigation instruments, delicate sea breeze moving loose papers on the chart table
 
 [ATMOSPHERE]
-elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["해군"]}
+elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["가로 추천","해군"]}
 ]
 
 };
