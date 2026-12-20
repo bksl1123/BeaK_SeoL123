@@ -650,7 +650,34 @@ warm wooden brown, cream, muted pastel colors, dusty blue, soft red, sage green,
 magical secret village, cozy miniature fantasy world, playful and whimsical, heartwarming storybook atmosphere
 [VISUAL STYLE]
 exquisite anime illustration, adorable small chibi figures, detailed miniature diorama aesthetic, polished delicate semi-lineart, intricate tiny props and architecture, charming storybook illustration`, tags:["가로 추천","소인국","마을","책장"]},
-  {id:"prompt-028", title:"프롬프트 이름", description:"", category:"outfit", image:"assets/images/PROMPT12.png", text:``, tags:["캐릭터"]}
+  {id:"prompt-028", title:"내일의 파도는 평화롭길. (PIRATE ver)", description:"", category:"prompt", image:"assets/images/PROMPT28.png", text:`[POSE]
+holding a small transparent glass bottle up against the sunlight, examining the tiny rolled parchment inside, sunlight passing through the glass and illuminating the face, one elbow resting casually on the ship railing, head tilted slightly, a faint mischievous smile, relaxed carefree posture
+
+[EXPRESSION]
+curious, playful, quietly amused, a hint of adventurous excitement
+
+[OUTFIT]
+romantic fantasy pirate attire, loose ivory shirt with an open collar, deep ocean-blue waistcoat, elegant leather belts, antique gold ornaments, flowing fabric, intricate nautical accessories
+
+[BACKGROUND]
+wooden pirate ship deck, brilliant turquoise ocean stretching toward the horizon, crystal-clear sparkling waves, vivid cerulean sky, fluffy white clouds, distant tropical islands, fluttering sails and ropes, sunlight filtering through the glass bottle, scattered golden reflections, gentle sea breeze
+
+[ATMOSPHERE]
+dreamlike maritime adventure, sun-drenched summer afternoon, carefree romantic atmosphere, vivid turquoise and aquamarine palette, warm golden sunlight, sparkling highlights, whimsical storybook aesthetic`, tags:["해적"]},
+  {id:"prompt-029", title:"내일의 파도는 평화롭길. (NAVY ver)", description:"", category:"prompt", image:"assets/images/PROMPT29.png", text:`[POSE]
+leaning over an elegant wooden navigation table, one hand resting beside an unfolded antique nautical chart, the other holding a delicate brass compass, tracing a route across the map with one finger, slightly leaning forward, gaze focused on the chart, composed and thoughtful posture
+
+[EXPRESSION]
+serene, contemplative, quietly confident, subtle gentle expression
+
+[OUTFIT]
+elegant ivory-white naval officer uniform, refined deep navy accents, intricate gold epaulettes, ornamental gold buttons, high collar, tailored silhouette, white gloves, flowing long coat
+
+[BACKGROUND]
+open navigation deck of a majestic white naval sailing ship, expansive panoramic view of brilliant sapphire and turquoise ocean, clear luminous blue sky, soft drifting white clouds, enormous white sails glowing in sunlight, antique brass telescope, compass and navigation instruments, delicate sea breeze moving loose papers on the chart table
+
+[ATMOSPHERE]
+elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["해군"]}
 ]
 
 };
