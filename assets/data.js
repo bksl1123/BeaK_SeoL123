@@ -65,7 +65,7 @@ const SITE_DATA = {
     {name:"달님", note:"@dallune1125", image:"assets/images/백설달님1.png", url:"https://dallune1125.luv3r.me/"},
     {name:"청윤", note:"@lumi__24", image:"assets/images/백설청윤1.png", url:"https://yoon.luv3r.me/"},
     {name:"UPA", note:"@yuparu3123", image:"assets/images/백설우파1.png", url:"https://drowned-light-archive.lovable.app/"},
-    {name:"먐미", note:"@deary0urcat", image:"assets/images/백설먐1.png", url:"https://myammi.luv3r.me/"},
+    {name:"먐미", note:"@deary0urcat", image:"assets/images/백설먐미1.png", url:"https://myammi.luv3r.me/"},
   ],
 
   characters: [
