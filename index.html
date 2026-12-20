@@ -7,6 +7,9 @@
   <meta name="theme-color" content="#0b1d3b">
   <meta name="description" content="BEAK SEOL — a little archive in a winter fairytale forest.">
   <title>BEAK SEOL — A Winter Fairytale</title>
+
+  <link rel="icon" type="image/png" href="assets/images/사이트아이콘.png">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Gowun+Batang:wght@400;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -14,20 +17,10 @@
 </head>
 <body>
   <div class="snow-grain" aria-hidden="true"></div>
-
-  <div class="topline">
-    <span>✦ PERSONAL ARCHIVE / EST. 2026</span>
-    <span>WELCOME TO THE WINTER WOODS</span>
-  </div>
-
+  <div class="topline"><span>✦ PERSONAL ARCHIVE / EST. 2026</span><span>WELCOME TO THE WINTER WOODS</span></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="BEAK SEOL home">
-      <span class="brand-apple">✦</span>
-      <span>BEAK <i>SEOL</i></span>
-    </a>
-
+    <a class="brand" href="#home" aria-label="BEAK SEOL home"><span class="brand-apple">✦</span><span>BEAK <i>SEOL</i></span></a>
     <button class="menu-toggle" aria-label="메뉴 열기" aria-expanded="false">☰</button>
-
     <nav class="main-nav" aria-label="주 메뉴">
       <a href="#profile">PROFILE <small>01</small></a>
       <a href="#characters">CHARACTERS <small>02</small></a>
@@ -36,197 +29,83 @@
       <a href="#friends">FRIENDS <small>05</small></a>
     </nav>
   </header>
-
   <main id="home">
-
     <section class="hero-photo section-shell" aria-label="메인 배너">
-      <img id="heroBannerImage" class="hero-photo-image" alt="">
+      <img class="hero-photo-image" src="assets/images/main-banner.jpg" alt="" onerror="this.style.display='none'">
       <div class="hero-photo-shade"></div>
-
       <div class="hero-photo-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE ARCHIVE IN THE WOODS</p>
         <h1>BEAK <em>SEOL</em><span>.</span></h1>
         <p class="hero-korean">눈 내리는 숲속, 백설의 작은 기록실.</p>
-        <p class="hero-desc">
-          캐릭터와 이미지, 프롬프트와 좋아하는 것들을<br>
-          조용히 모아두는 겨울 동화 속 아카이브입니다.
-        </p>
+        <p class="hero-desc">캐릭터와 이미지, 프롬프트와 좋아하는 것들을<br>조용히 모아두는 겨울 동화 속 아카이브입니다.</p>
       </div>
-
-      <div class="hero-photo-caption">
-        <span>THE WINTER WOODS</span>
-        <span>NO. 001 / 白雪</span>
-      </div>
+      <div class="hero-photo-caption"><span>THE WINTER WOODS</span><span>NO. 001 / 白雪</span></div>
     </section>
-
     <section class="oneword-dock section-shell" id="message" aria-label="백설의 한마디">
       <div class="oneword-character">
-        <img id="introImage" alt="백설 캐릭터">
+        <img id="introImage" src="assets/images/main-character.png" alt="백설 캐릭터" onerror="this.style.display='none'">
       </div>
-
       <div class="oneword-copy">
         <span class="oneword-label">A LITTLE WORD FROM BEAK SEOL</span>
         <button id="drawFortune" class="speech-bubble" type="button" aria-live="polite">
           <span id="fortuneResult">말풍선을 눌러 백설의 한마디를 확인해 보세요.</span><i>❄</i>
         </button>
       </div>
-
       <span class="oneword-deco">🍎</span>
     </section>
-
     <section class="intro-strip section-shell">
-      <span class="strip-mark">❄</span>
-      <p>“Somewhere between the snow and the trees, there is a place for every little obsession.”</p>
-      <span class="strip-mark">🍎</span>
+      <span class="strip-mark">❄</span><p>“Somewhere between the snow and the trees, there is a place for every little obsession.”</p><span class="strip-mark">🍎</span>
     </section>
-
     <section class="content-section section-shell" id="profile">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">01 / THE PERSON BEHIND THE SCREEN</p>
-          <h2>PROFILE<span>.</span></h2>
-        </div>
-        <span class="heading-side">A NOTE FROM THE OWNER</span>
-      </div>
-
+      <div class="section-heading"><div><p class="eyebrow">01 / THE PERSON BEHIND THE SCREEN</p><h2>PROFILE<span>.</span></h2></div><span class="heading-side">A NOTE FROM THE OWNER</span></div>
       <div class="profile-layout">
         <div class="profile-visual">
           <div class="profile-visual-inner">
             <span class="visual-top">白雪 · WINTER ARCHIVE</span>
-            <img id="profileImage" class="profile-owner-image" alt="백설 프로필 이미지">
+            <img id="profileImage" class="profile-owner-image" src="assets/images/profile.png" alt="백설 프로필 이미지" onerror="this.style.display='none'">
             <span class="visual-bottom">A SMALL PLACE<br>TO KEEP WHAT I LOVE</span>
           </div>
         </div>
-
         <div class="profile-text">
           <p class="profile-overline">HELLO, INTERNET!</p>
           <h3 id="profileTitle">안녕하세요, 백설입니다.</h3>
           <p id="profileIntro" class="body-copy"></p>
-
           <div class="profile-facts">
             <div><small>NAME</small><b id="ownerName">BEAK SEOL</b></div>
             <div><small>LIKES</small><b id="ownerLikes">—</b></div>
             <div><small>DISLIKES</small><b id="ownerDislikes">—</b></div>
           </div>
-
-          <div class="social-links">
-            <a id="xLink" href="#" target="_blank" rel="noopener">X / TWITTER ↗</a>
-            <a id="spinLink" href="#" target="_blank" rel="noopener">SPINSPIN ↗</a>
-          </div>
+          <div class="social-links"><a id="xLink" href="#" target="_blank" rel="noopener">X / TWITTER ↗</a><a id="spinLink" href="#" target="_blank" rel="noopener">SPINSPIN ↗</a></div>
         </div>
       </div>
     </section>
-
     <section class="content-section section-shell" id="characters">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">02 / THE PEOPLE IN THIS STORY</p>
-          <h2>CHARACTERS<span>.</span></h2>
-        </div>
-        <span class="heading-side" id="characterCount">CHARACTER INDEX</span>
-      </div>
-
-      <div class="tools-row">
-        <p>이름과 이미지를 둘러보고, 필요한 외형 프롬프트만 복사해서 사용해주세요.</p>
-        <div class="search-wrap">
-          <span>⌕</span>
-          <input id="characterSearch" type="search" placeholder="캐릭터 검색" aria-label="캐릭터 검색">
-        </div>
-      </div>
-
-      <div class="filter-tabs" id="characterFilters">
-        <button class="active" data-filter="all">ALL</button>
-        <button data-filter="male">MALE</button>
-        <button data-filter="female">FEMALE</button>
-      </div>
-
+      <div class="section-heading"><div><p class="eyebrow">02 / THE PEOPLE IN THIS STORY</p><h2>CHARACTERS<span>.</span></h2></div><span class="heading-side" id="characterCount">CHARACTER INDEX</span></div>
+      <div class="tools-row"><p>이름과 이미지를 둘러보고, 필요한 외형 프롬프트만 복사해서 사용해주세요.</p><div class="search-wrap"><span>⌕</span><input id="characterSearch" type="search" placeholder="캐릭터 검색" aria-label="캐릭터 검색"></div></div>
+      <div class="filter-tabs" id="characterFilters"><button class="active" data-filter="all">ALL</button><button data-filter="male">MALE</button><button data-filter="female">FEMALE</button></div>
       <div class="character-grid" id="characterList"></div>
     </section>
-
     <section class="content-section section-shell" id="pairs">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">03 / TWO CHARACTERS, ONE FRAME</p>
-          <h2>PAIRS<span>.</span></h2>
-        </div>
-        <span class="heading-side">TOGETHER ARCHIVE</span>
-      </div>
-
+      <div class="section-heading"><div><p class="eyebrow">03 / TWO CHARACTERS, ONE FRAME</p><h2>PAIRS<span>.</span></h2></div><span class="heading-side">TOGETHER ARCHIVE</span></div>
       <p class="section-lead">함께 있을 때 더 특별한 두 캐릭터의 기록.</p>
       <div class="pairs-grid" id="pairList"></div>
     </section>
-
     <section class="content-section section-shell" id="prompts">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">04 / WORDS THAT MAKE PICTURES</p>
-          <h2>PROMPTS<span>.</span></h2>
-        </div>
-        <span class="heading-side">SNOW APPLE ARCHIVE</span>
-      </div>
-
-      <div class="tools-row">
-        <p>사진과 제목을 누르면 상세 페이지가 열립니다. 복사 버튼으로 가져가실 수 있어요.</p>
-        <div class="search-wrap">
-          <span>⌕</span>
-          <input id="promptSearch" type="search" placeholder="프롬프트 검색" aria-label="프롬프트 검색">
-        </div>
-      </div>
-
-      <div class="filter-tabs" id="promptFilters">
-        <button class="active" data-filter="all">ALL</button>
-        <button data-filter="prompt">SCENE / PROMPT</button>
-        <button data-filter="outfit">OUTFIT</button>
-      </div>
-
+      <div class="section-heading"><div><p class="eyebrow">04 / WORDS THAT MAKE PICTURES</p><h2>PROMPTS<span>.</span></h2></div><span class="heading-side">SNOW APPLE ARCHIVE</span></div>
+      <div class="tools-row"><p>사진과 제목을 누르면 상세 페이지가 열립니다. 복사 버튼으로 가져가질 수 있어요.</p><div class="search-wrap"><span>⌕</span><input id="promptSearch" type="search" placeholder="프롬프트 검색" aria-label="프롬프트 검색"></div></div>
+      <div class="filter-tabs" id="promptFilters"><button class="active" data-filter="all">ALL</button><button data-filter="prompt">SCENE / PROMPT</button><button data-filter="outfit">OUTFIT</button></div>
       <div class="prompt-grid" id="promptList"></div>
     </section>
-
     <section class="content-section section-shell" id="friends">
-      <div class="section-heading">
-        <div>
-          <p class="eyebrow">05 / PEOPLE I LIKE TO KEEP AROUND</p>
-          <h2>FRIENDS<span>.</span></h2>
-        </div>
-        <span class="heading-side">GOOD PEOPLE, GOOD LINKS</span>
-      </div>
-
+      <div class="section-heading"><div><p class="eyebrow">05 / PEOPLE I LIKE TO KEEP AROUND</p><h2>FRIENDS<span>.</span></h2></div><span class="heading-side">GOOD PEOPLE, GOOD LINKS</span></div>
       <p class="section-lead">눈 내리는 숲에 들러준 고마운 사람들.</p>
       <div class="friends-grid" id="friendsList"></div>
     </section>
-
-    <section class="closing section-shell">
-      <div class="closing-line"></div>
-      <p>THE END OF THIS PATH, NOT THE STORY.</p>
-      <span>🍎</span>
-      <a href="#home">BACK TO THE TOP ↑</a>
-    </section>
-
+    <section class="closing section-shell"><div class="closing-line"></div><p>THE END OF THIS PATH, NOT THE STORY.</p><span>🍎</span><a href="#home">BACK TO THE TOP ↑</a></section>
   </main>
 
-  <footer class="site-footer">
-    <a class="brand" href="#home">
-      <span class="brand-apple">✦</span>
-      <span>BEAK <i>SEOL</i></span>
-    </a>
-    <span>MADE OF CHARACTERS & LITTLE OBSESSIONS.</span>
-    <span>© 2026 / WINTER WOODS ARCHIVE</span>
-  </footer>
-
-  <div class="music-player" id="musicPlayer">
-    <button id="audioToggle" class="play-button" aria-label="BGM 재생">▶</button>
-    <div class="music-meta">
-      <b>WINTER BACKGROUND MUSIC</b>
-      <span id="audioStatus">TRACK NOT ADDED YET</span>
-    </div>
-    <div class="volume-control">
-      <span>VOL.</span>
-      <input id="audioVolume" type="range" min="0" max="1" step="0.05" value="0.55" aria-label="음량">
-    </div>
-    <span class="music-snow">❄</span>
-    <audio id="bgm" loop preload="none"></audio>
-  </div>
-
+  <footer class="site-footer"><a class="brand" href="#home"><span class="brand-apple">✦</span><span>BEAK <i>SEOL</i></span></a><span>MADE OF CHARACTERS & LITTLE OBSESSIONS.</span><span>© 2026 / WINTER WOODS ARCHIVE</span></footer>
+  <div class="music-player" id="musicPlayer"><button id="audioToggle" class="play-button" aria-label="BGM 재생">▶</button><div class="music-meta"><b>WINTER BACKGROUND MUSIC</b><span id="audioStatus">TRACK NOT ADDED YET</span></div><div class="volume-control"><span>VOL.</span><input id="audioVolume" type="range" min="0" max="1" step="0.05" value="0.55" aria-label="음량"></div><span class="music-snow">❄</span><audio id="bgm" loop preload="none"></audio></div>
   <div class="prompt-modal" id="promptModal" aria-hidden="true">
     <div class="modal-backdrop" data-close-modal></div>
     <article class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
@@ -236,17 +115,14 @@
       <div class="modal-main-image" id="modalMainImage"></div>
       <div class="modal-gallery" id="modalGallery"></div>
       <div class="modal-description" id="modalDescription" hidden></div>
-      <div class="modal-copy-row">
-        <span>THE PROMPT IS HIDDEN</span>
-        <button id="copyPrompt" class="copy-main">COPY PROMPT ↗</button>
-      </div>
+      <div class="modal-copy-row"><span>THE PROMPT IS HIDDEN</span><button id="copyPrompt" class="copy-main">COPY PROMPT ↗</button></div>
       <p class="modal-copy-status" id="modalCopyStatus" aria-live="polite"></p>
     </article>
   </div>
-
   <script src="assets/data.js"></script>
   <script src="assets/winter.js"></script>
 </body>
 </html>
+
 
 
