@@ -687,7 +687,7 @@ open navigation deck of a majestic white naval sailing ship, expansive panoramic
 
 [ATMOSPHERE]
 elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["가로 추천","해군"]},
-  {id:"prompt-030", title:"정말 안 먹어줄거야?ㅜㅜ 정말?", description:"캐릭터 1이 울고 있는 친구입니다.", category:"prompt", image:"assets/images/PROMPT30.png", text:`[CHARACTER 1 - APPEARANCE]
+  {id:"prompt-030", title:"정말 안 먹어줄거야?ㅜㅜ ....정말?", description:"캐릭터 1이 울고 있는 친구입니다.", category:"prompt", image:"assets/images/PROMPT30.png", text:`[CHARACTER 1 - APPEARANCE]
 (Insert Character 1's appearance here)
 Chibi version only, maintain consistent appearance throughout all panels.
 
