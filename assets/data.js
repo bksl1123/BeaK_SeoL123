@@ -47,9 +47,12 @@ const SITE_DATA = {
   },
 
   pairs: [
-    {names:"(아토카 데린) 청루 X 유안 (백설)", image:"assets/images/청루유안1.png"},
-    {names:"(백설) 권의연 X 차연희 (아토카 데린)", image:"assets/images/의연연희1.png"},
-    {names:"(아토카 데린) 디라 X 유은성 (백설)", image:"assets/images/디라은성1.png"}
+    {names:"(아토카 데린) 청루 X 유안 (백설)", image:"assets/images/청루유안2.png"},
+    {names:"(백설) 권의연 X 차연희 (아토카 데린)", image:"assets/images/의연연희2.png"},
+    {names:"(아토카 데린) 디라 X 유은성 (백설)", image:"assets/images/디라은성2.png"},
+    {names:"(가남) 아드리안 발렌티스 X 루시엔 바스티온 (백설)", image:"assets/images/아드리안루시엔1.png"},
+    {names:"(우파) 루카스 X 루셀 (백설)", image:"assets/images/루카스루셀1.png"}
+    
   ],
 
   friends: [
@@ -127,7 +130,11 @@ const SITE_DATA = {
 
     {name:"설우희", gender:"female", species:"other", type:"PERSONA", image:"assets/images/설우희1.png", prompt:"1girl, beautiful feminine appearance, long flowing pure white hair, voluminous wavy long hair cascading gracefully down the back, soft silky hair texture, delicate pure white eyelashes, long sharp pointed eyelashes with distinct spiky individual lash tips, beautiful pure white eyes, snowflake-shaped crystalline patterns embedded within the irises, intricate delicate snow crystal details inside the eyes, icy crystalline eye highlights, frosty sparkling reflections, ethereal winter-like beauty, elegant and mysterious appearance.", tags:["눈","여"]},
 
-    {name:"정여한", gender:"male", species:"other", type:"PERSONA", image:"assets/images/정여한1.png", prompt:"1boy, handsome and elegant young man, long flowing sky-blue hair with a subtle golden sheen, lustrous golden-tinted light blue hair, silky smooth long hair, high ponytail hairstyle, long voluminous ponytail cascading down his back, soft flowing hair strands, delicate wispy bangs, beautiful fresh light green eyes, clear jade-green irises, long pale sky-blue eyelashes, matching light blue eyelashes, fair smooth skin, refined and graceful facial features, elegant masculine beauty", tags:["장발","포니테일"]}
+    {name:"정여한", gender:"male", species:"other", type:"PERSONA", image:"assets/images/정여한1.png", prompt:"1boy, handsome and elegant young man, long flowing sky-blue hair with a subtle golden sheen, lustrous golden-tinted light blue hair, silky smooth long hair, high ponytail hairstyle, long voluminous ponytail cascading down his back, soft flowing hair strands, delicate wispy bangs, beautiful fresh light green eyes, clear jade-green irises, long pale sky-blue eyelashes, matching light blue eyelashes, fair smooth skin, refined and graceful facial features, elegant masculine beauty", tags:["장발","포니테일"]},
+
+    {name:"루시엔 바스티온", gender:"male", species:"other", type:"PERSONA", image:"assets/images/루시엔1.png", prompt:"1boy, male, exceptionally handsome, breathtakingly beautiful, tall stature, very slender physique, pale porcelain-white skin, short muted dusty pink hair with a subtle gray undertone, neatly styled hair, smooth well-groomed hairstyle, bangs naturally falling over the forehead, forehead fully covered by bangs, long pink eyelashes matching his hair color, sharply upturned eyes, long narrow elongated eyes, long sharply extended outer eye corners, sharply angled eyebrows, pale sky-blue irises, elegant catlike appearance, cold sharp gaze, ornate silver ear cuffs wrapping elegantly along the outer curves of the ears, delicate layered silver ear cuffs with tiny pale sky-blue gemstones, intricate filigree details resembling delicate vines, small crystal accents embedded into the silver, asymmetrical ear cuff design, no dangling earrings", tags:["정령사"]},
+
+    {name:"루셀", gender:"male", species:"other", type:"PERSONA", image:"assets/images/루셀1.png", prompt:"1boy, male, unbelievably handsome, exceptionally beautiful masculine features, delicate refined beauty, tall stature, slender physique, lean body, pale porcelain-white skin, jet-black hair, long hair tied back into a low ponytail, front hair swept upward and away from the forehead, forehead exposed, a few loose bangs and delicate flyaway strands naturally falling around the face, long narrow eyes, straight horizontally elongated eye shape, straight outer eye corners, muted deep green irises, straight expressionless mouth, soft pale pink lips, a small plus-shaped tattoo beneath the right eye", tags:["장발","타투"]}
 
   ],
 
@@ -679,7 +686,53 @@ elegant ivory-white naval officer uniform, refined deep navy accents, intricate 
 open navigation deck of a majestic white naval sailing ship, expansive panoramic view of brilliant sapphire and turquoise ocean, clear luminous blue sky, soft drifting white clouds, enormous white sails glowing in sunlight, antique brass telescope, compass and navigation instruments, delicate sea breeze moving loose papers on the chart table
 
 [ATMOSPHERE]
-elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["가로 추천","해군"]}
+elegant nautical fantasy, tranquil sunlit afternoon, refined and majestic atmosphere, pristine white and sapphire-blue palette, cool ocean reflections, soft luminous lighting, classical maritime romance`, tags:["가로 추천","해군"]},
+  {id:"prompt-030", title:"정말 안 먹어줄거야?ㅜㅜ 정말?", description:"캐릭터 1이 울고 있는 친구입니다.", category:"prompt", image:"assets/images/PROMPT30.png", text:`[CHARACTER 1 - APPEARANCE]
+(Insert Character 1's appearance here)
+Chibi version only, maintain consistent appearance throughout all panels.
+
+[CHARACTER 2 - APPEARANCE]
+(Insert Character 2's appearance here)
+Chibi version only, maintain consistent appearance throughout all panels.
+Never mix the appearances of the two characters.
+
+[COMPOSITION]
+three-panel vertical comic strip, exactly three stacked horizontal panels, clear panel divisions, sequential storytelling, both characters in consistent chibi proportions.
+
+[PANEL 1 - COOKING]
+Character 1 only, no other characters present, standing beside a kitchen counter, shown in side profile, carefully scooping strange unidentified ingredients into a bowl using a tiny shovel-shaped scoop, bizarre colorful ingredients, strange cooking utensils, diligently preparing a suspicious dish, innocent focused expression.
+
+[PANEL 2 - OFFERING]
+Character 1 only, holding a bowl with both hands and extending it directly toward the viewer, proudly presenting a bizarre and extremely unappetizing concoction, unnatural neon green and purple colors, thick slimy texture, strange floating chunks, bubbling surface, ominous green smoke rising from the bowl, faint eerie glow, suspicious mysterious food, exaggerated foreshortening, bowl prominently enlarged in the foreground, hopeful expression, expectant eyes.
+
+[PANEL 3 - INTIMIDATION]
+Character 2 in chibi form, standing prominently in the foreground behind the table, one hand firmly planted on the tabletop, leaning forward intimidatingly, other hand extending a spoonful of the bizarre concoction directly toward the viewer, strange neon-colored goo dripping from the spoon, wisps of eerie smoke rising from the food, terrifyingly menacing posture, upper half of the face obscured by deep black shadows, heavily darkened eye area, sinister wide grin, piercing intimidating gaze, expression demanding the viewer to eat the food.
+
+Character 1 hiding directly behind Character 2, only the head and a small portion of the body peeking out from behind Character 2, visibly crying, large tears streaming down both cheeks, trembling lips, frightened watery eyes, timidly looking toward the viewer.
+
+[POSE]
+Panel 1: Character 1 standing at the kitchen counter, carefully scooping ingredients into a bowl with a small shovel-shaped scoop.
+Panel 2: Character 1 extending the finished dish toward the viewer with both hands.
+Panel 3: Character 2 leaning over the table, one palm pressed firmly against the tabletop, other arm stretched forward holding a spoon toward the viewer. Character 1 hiding behind Character 2, peeking out from the side.
+
+[EXPRESSION]
+Character 1: innocent concentration in the first panel, hopeful anticipation in the second panel, terrified crying expression in the third panel.
+Character 2: extremely menacing expression, sinister wide grin, intimidating gaze, dark oppressive presence.
+
+[OUTFIT]
+Character 1: cute casual homewear, oversized cozy sweatshirt, simple comfortable bottoms.
+Character 2: neat dark-colored casual outfit, simple but slightly intimidating styling.
+
+[BACKGROUND]
+Simple cozy home kitchen, kitchen counter, dining table, a few cooking utensils, minimal furniture, clean uncluttered interior, consistent kitchen setting across all three panels.
+
+[CAMERA & COMPOSITION]
+Panel 1: side-view medium shot focused on Character 1 and the cooking bowl.
+Panel 2: frontal view, bowl pushed close to the camera, strong foreground emphasis.
+Panel 3: frontal medium shot, Character 2 dominating the foreground, spoon prominently enlarged through foreshortening, table visible in the foreground, Character 1's tearful face peeking out from behind Character 2.
+
+[MOOD & STYLE]
+absurd dark comedy, cute chibi characters contrasted with exaggerated horror-comedy expressions, intimidating manga gag aesthetic, dramatic black facial shadows, expressive visual storytelling, playful psychological horror parody, clean anime coloring, readable comic panels, uncluttered composition.`, tags:["괴식"]}
 ]
 
 };
