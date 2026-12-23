@@ -742,7 +742,31 @@ absurd dark comedy, cute chibi characters contrasted with exaggerated horror-com
 [BACKGROUND] dark cozy bedroom, personal gaming and streaming setup, decorated Christmas tree in the background, wrapped Christmas presents beneath the tree, warm fairy lights, small Christmas decorations, festive indoor holiday atmosphere, computer desk, gaming equipment, softly illuminated room
 [LIGHTING] dark ambient room lighting, cool blue and purple monitor glow illuminating the character’s face and body, computer screen light as the main light source, warm golden Christmas tree lights in the background, subtle colored reflections from the glowing headset, cinematic contrast between cool and warm lighting
 [CAMERA & COMPOSITION] camera positioned on top of the computer monitor, slightly elevated webcam perspective, looking toward the seated character, medium-full shot, natural webcam framing, raised knee and visible underwear clearly shown, casual candid streaming screenshot composition, computer-monitor perspective
-[MOOD & STYLE] late-night Christmas livestream atmosphere, cozy but slightly moody, relaxed indoor Christmas celebration, effortlessly stylish, modern internet streamer aesthetic, cinematic anime illustration, detailed lighting, polished rendering, gender-neutral character`, tags:["가로 추천","불미","크리스마스","방송인"]}
+[MOOD & STYLE] late-night Christmas livestream atmosphere, cozy but slightly moody, relaxed indoor Christmas celebration, effortlessly stylish, modern internet streamer aesthetic, cinematic anime illustration, detailed lighting, polished rendering, gender-neutral character`, tags:["가로 추천","불미","크리스마스","방송인"]},
+  {id:"prompt-032", title:"우리의 크리스마스는 여름이야!", description:"", category:"prompt", image:"assets/images/PROMPT32.png", text:`[POSE]
+dynamic full-body summer pose, body leaning playfully to one side, one leg lifted with lively movement, one hand holding a tiny turtle mascot wearing a Santa hat, the other hand playfully adjusting the Santa hat, flowing natural posture
+
+[EXPRESSION]
+bright cheerful smile, playful sparkling eyes, joyful and carefree expression
+
+[OUTFIT]
+festive summer swimsuit inspired by Christmas, cute Santa-themed swimsuit with white fluffy trim, playful red and white details, small Christmas ribbon accents, Santa hat, lightweight beachwear accessories, summery and comfortable design
+
+[CHARACTERS & DECORATIONS]
+one main character in normal body proportions, accompanied by two or three much smaller chibi versions of the same character
+small mascot-style turtle characters with rounded bodies and tiny dot eyes, wearing miniature Santa hats and tiny Christmas accessories
+one chibi turtle riding an inflatable swimming ring, another peeking out from behind the main character
+a surfboard decorated with simple Christmas motifs, tropical fish, coral branches and seaweed
+a small stylized white Christmas tree decorated with seashells, starfish and subtle festive ornaments
+
+[BACKGROUND]
+clean light-colored graphic background, minimal and spacious composition, a few floating sticker-like decorations including snowflakes, stars, Christmas ornaments, tropical fish and ocean waves, subtle summer Christmas atmosphere
+
+[CAMERA & COMPOSITION]
+dynamic full-body composition, main character as the central focus, smaller chibi characters integrated naturally into the scene, a balanced combination of character interactions and scattered decorative elements, clear silhouette and generous negative space
+
+[MOOD & STYLE]
+playful summer Christmas concept, southern hemisphere Christmas atmosphere, cheerful seasonal contrast between tropical summer and Christmas festivities, polished anime illustration, clean linework, vivid and harmonious colors`, tags:["가로 세로 무관","여름","크리스마스"]}
 ]
 
 };
