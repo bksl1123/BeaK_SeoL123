@@ -766,7 +766,33 @@ clean light-colored graphic background, minimal and spacious composition, a few 
 dynamic full-body composition, main character as the central focus, smaller chibi characters integrated naturally into the scene, a balanced combination of character interactions and scattered decorative elements, clear silhouette and generous negative space
 
 [MOOD & STYLE]
-playful summer Christmas concept, southern hemisphere Christmas atmosphere, cheerful seasonal contrast between tropical summer and Christmas festivities, polished anime illustration, clean linework, vivid and harmonious colors`, tags:["가로 세로 무관","여름","크리스마스"]}
+playful summer Christmas concept, southern hemisphere Christmas atmosphere, cheerful seasonal contrast between tropical summer and Christmas festivities, polished anime illustration, clean linework, vivid and harmonious colors`, tags:["가로 세로 무관","여름","크리스마스"]},
+{id:"prompt-033", title:"특별한 날인데, 내가 할래", description:"[INSERT HAIR COLOR HERE] 부분을 수정할 시 아래에 있는 캐릭터 머리색을 바꿀 수 있습니다.", category:"prompt", image:"assets/images/PROMPT33.png", text:`cinematic low-angle POV, intimate over-the-shoulder perspective from a person lying on a bed, camera positioned near the reclining person's shoulder and upper chest, looking upward at the character, strong foreground perspective, character clearly visible as the main subject, intimate bedroom composition, both characters are adults
+
+[POSE]
+the character sitting astride the lap of another person lying on the bed, positioned over their upper thighs and pelvis, facing the reclining person, looking down directly at them, one hand gently lifting the front of their pajama shirt toward the upper chest, revealing only a subtle glimpse of the waist and abdomen, the other hand resting naturally, slightly leaning forward
+
+The reclining person's face is completely outside the frame and never visible. Only a portion of their hair is visible near the foreground, along with their arm reaching around and holding the character firmly but gently by the waist. The hand gripping the character's waist is clearly visible.
+
+[OTHER CHARACTER'S HAIR]
+hair color: [INSERT HAIR COLOR HERE]
+only the reclining person's hair is visible in the foreground, partially framing the bottom edge of the composition, face completely cropped out
+
+[EXPRESSION]
+deeply flushed cheeks, half-lidded eyes, seductive downward gaze, slightly parted lips, tongue lightly brushing the lower lip, teasing and provocative expression, subtle embarrassed intensity
+
+[OUTFIT]
+neat and stylish pajama set, elegant button-up pajama shirt with a clean collar and simple buttons, slightly loose fit, matching short pajama shorts, smooth soft fabric, understated design, tasteful and tidy appearance
+
+[BACKGROUND]
+dark cozy bedroom at night, large bed with softly rumpled bedding, dim bedside lighting, large window in the background, snow gently falling outside the window, faint blue moonlight filtering through the curtains, warm and cool lighting contrast, quiet winter night atmosphere
+
+[LIGHTING & COLOR]
+dim warm amber bedside lighting, cool blue moonlight from the window, soft shadows, subtle highlights on the character's face and clothing, rich nighttime colors, cinematic contrast
+
+[MOOD & STYLE]
+mature romantic tension, sensual and intimate atmosphere, teasing affection, quiet winter night, sophisticated anime illustration, delicate clean lineart, beautifully rendered expressions, soft detailed shading, cinematic composition`, tags:["세로 추천"]}
+  
 ]
 
 };
