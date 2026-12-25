@@ -792,7 +792,7 @@ dim warm amber bedside lighting, cool blue moonlight from the window, soft shado
 
 [MOOD & STYLE]
 mature romantic tension, sensual and intimate atmosphere, teasing affection, quiet winter night, sophisticated anime illustration, delicate clean lineart, beautifully rendered expressions, soft detailed shading, cinematic composition`, tags:["세로 추천"]},
-  {id:"prompt-034", title:"이 달이 따다주면, 다시 돌아와줄래?", description:"", category:"prompt", image:"assets/images/PROMPT34.png", text:`[COMPOSITION]
+  {id:"prompt-034", title:"이 달이 따다 주면, 다시 돌아와줄래?", description:"", category:"prompt", image:"assets/images/PROMPT34.png", text:`[COMPOSITION]
 cinematic horizontal composition, character lying diagonally on a vast snow-covered landscape, upper body slightly raised, side-view three-quarter angle, character positioned on the left side of the frame, one outstretched hand extending toward the right foreground, enormous full moon precisely aligned above the character's palm through forced perspective, creating the illusion that the moon is resting on the small mound of snow in their hand, expansive dark night sky, large areas of negative space
 
 [POSE]
