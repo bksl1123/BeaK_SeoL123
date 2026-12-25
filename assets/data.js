@@ -791,7 +791,50 @@ dark cozy bedroom at night, large bed with softly rumpled bedding, dim bedside l
 dim warm amber bedside lighting, cool blue moonlight from the window, soft shadows, subtle highlights on the character's face and clothing, rich nighttime colors, cinematic contrast
 
 [MOOD & STYLE]
-mature romantic tension, sensual and intimate atmosphere, teasing affection, quiet winter night, sophisticated anime illustration, delicate clean lineart, beautifully rendered expressions, soft detailed shading, cinematic composition`, tags:["세로 추천"]}
+mature romantic tension, sensual and intimate atmosphere, teasing affection, quiet winter night, sophisticated anime illustration, delicate clean lineart, beautifully rendered expressions, soft detailed shading, cinematic composition`, tags:["세로 추천"]},
+  {id:"prompt-034", title:"이 달이 따다주면, 다시 돌아와줄래?", description:"", category:"prompt", image:"assets/images/PROMPT34.png", text:`[COMPOSITION]
+cinematic horizontal composition, character lying diagonally on a vast snow-covered landscape, upper body slightly raised, side-view three-quarter angle, character positioned on the left side of the frame, one outstretched hand extending toward the right foreground, enormous full moon precisely aligned above the character's palm through forced perspective, creating the illusion that the moon is resting on the small mound of snow in their hand, expansive dark night sky, large areas of negative space
+
+[POSE]
+lying on their stomach and slightly on their side in deep snow, upper body loosely supported by one bent arm, the other arm extended forward and slightly upward, palm facing the sky, gently cupping a small mound of freshly fallen snow, fingers naturally curved around the snow, head turned toward the raised palm, quietly gazing at the snow with the moon appearing to rest upon it, hair naturally spread across the snow
+
+[EXPRESSION]
+vacant and wistful expression, distant unfocused eyes, heavy slightly lowered eyelids, subtly parted lips, one single tear trailing down the cheek, restrained sadness, quiet longing, emotionally exhausted yet holding onto a faint hope, no exaggerated crying
+
+[OUTFIT]
+thick charcoal-grey winter coat, oversized padded winter jacket with a high collar, layered dark knitwear underneath, long sleeves covering the wrists, comfortable practical winter clothing, natural fabric folds, slightly rumpled from lying in the snow, snow accumulated on the shoulders, sleeves, back and collar
+
+[BACKGROUND]
+vast open snow-covered landscape, gently rolling snowdrifts, deep midnight winter sky, enormous luminous full moon positioned directly above the snow-filled palm through precise visual alignment, faint flowing aurora borealis stretching across the distant sky, sparse dim stars, gentle snowfall, snowflakes accumulating on the character's hair and clothing, distant horizon almost disappearing into darkness
+
+[LIGHTING & SHADOW]
+dramatic chiaroscuro lighting, single light source, the full moon as the only source of illumination, extreme contrast between moonlit surfaces and deep darkness
+
+directional moonlight falling diagonally from the upper right, only surfaces directly exposed to the moonlight are illuminated, all other areas sink into deep blue-black shadows
+
+strong directional cast shadows across the character's body and snowy ground, sharply defined shadow shapes, deep occlusion shadows beneath the body, beneath the arms, inside clothing folds and between strands of hair
+
+the upper edges of the character's hair, face, shoulders, coat and outstretched hand catching faint cold silver moonlight, the rest of the body almost disappearing into darkness
+
+the snow in the character's palm catching the brightest light, a small concentrated silver-white highlight, the single tear reflecting a tiny point of moonlight
+
+snow-covered landscape mostly swallowed by darkness, only scattered ridges and uneven snow surfaces revealed by narrow strips of moonlight, distant background nearly black
+
+aurora extremely faint and subdued, barely visible behind the darkness, no independent glow illuminating the surroundings
+
+deep indigo, charcoal navy and near-black shadows, very limited silver-blue highlights, almost monochromatic, low-key cinematic lighting, dramatic light falloff, rich shadow depth
+
+[ART STYLE & COLORING]
+sparse expressive painterly illustration, unfinished fine art study, loose sketch combined with selective painting, intentionally incomplete rendering, large areas of exposed raw canvas and unpainted paper texture, extensive negative space
+
+extremely selective coloring, partial color coverage, rough diagonal brushstrokes, broken angular hatching, visible sketch lines, dry-brush scratches, irregular pigment patches, loose charcoal underdrawing, shadows constructed from a few overlapping strokes of muted pigment
+
+color concentrated selectively in shadow areas and illuminated edges, large portions left unpainted, fragmented forms, unfinished edges, irregular brush pressure, expressive use of empty space
+
+character and background sharing exactly the same unfinished painting technique, face, hair, clothing, snow, moon, aurora and sky all depicted through the same sparse sketch-and-paint process
+
+[MOOD & ATMOSPHERE]
+profound solitude, quiet heartbreak, nostalgic longing, the impossible wish to bring the moon to someone who is no longer there, silent winter night, oppressive stillness, fragile hope surrounded by darkness, melancholic visual poetry, ethereal yet deeply lonely`, tags:["가로 추천"]}
   
 ]
 
