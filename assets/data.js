@@ -835,7 +835,7 @@ character and background sharing exactly the same unfinished painting technique,
 
 [MOOD & ATMOSPHERE]
 profound solitude, quiet heartbreak, nostalgic longing, the impossible wish to bring the moon to someone who is no longer there, silent winter night, oppressive stillness, fragile hope surrounded by darkness, melancholic visual poetry, ethereal yet deeply lonely`, tags:["가로 추천"]},
-  {id:"prompt-034", title:"으음~.. 맛있다.", description:"캐릭터 1이 핥고 있는 쪽입니다.", category:"prompt", image:"assets/images/PROMPT34.png", text:`[CHARACTER APPEARANCE]
+  {id:"prompt-035", title:"으음~.. 맛있다.", description:"캐릭터 1이 핥고 있는 쪽입니다.", category:"prompt", image:"assets/images/PROMPT35.png", text:`[CHARACTER APPEARANCE]
 [CHARACTER 1]
 (Insert character 1 appearance here)
 
