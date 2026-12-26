@@ -843,19 +843,19 @@ profound solitude, quiet heartbreak, nostalgic longing, the impossible wish to b
 (Insert character 2 appearance here)
 
 [COMPOSITION & POSE]
-extreme close-up, tightly framed upper body shot, very close high-angle overhead perspective, camera looking down at both characters, character 1 holding the tiny character 2 in one hand, character 2 small enough to fit in the palm, extreme size difference, character 1 tilting their face upward toward the camera, character 1 extending their own tongue and pressing it against character 2's body, tongue clearly belonging to character 1, character 2 desperately pushing character 1's tongue away with both hands, trembling body, defensive posture, thick saliva dripping from character 1's tongue, long saliva strands and droplets, character 2's white shirt visibly damp
+upper body shot, medium close-up, slightly low angle looking upward at character 1, extreme size difference, character 1 holding the tiny character 2 in one hand, character 2 small enough to fit in the palm, character 1 leaning forward with tongue sticking out and licking character 2, thick saliva dripping in long strands, saliva droplets falling, character 2's clothes visibly soaked and wet, character 2 desperately pushing against character 1's tongue with both tiny hands, trembling body, visibly shaking, curled-up defensive posture
 
 [EXPRESSION]
-character 1 looking upward with crazed heart-shaped pupils, obsessive unhinged gaze, manic grin, heavily flushed cheeks with dense diagonal blush hatching, character 2 intensely flushed bright red, frightened and overwhelmed expression, tightly closed mouth, wide trembling eyes
+character 1 staring down at character 2 with a completely unhinged expression, crazed heart-shaped pupils, heart-filled eyes, obsessive lovestruck grin, heavily flushed cheeks with dense diagonal blush hatching, character 2 bright red from head to toe, intensely flushed face, panicked expression, wide trembling eyes, distressed and overwhelmed
 
 [OUTFIT]
-character 1 wearing a simple black shirt, character 2 wearing a simple white shirt
+character 1 wearing a simple black shirt, character 2 wearing a simple white shirt, character 2's shirt damp and clinging from moisture
 
 [BACKGROUND]
-plain pure white background
+plain pure white background, minimal clean background
 
 [MOOD & STYLE]
-exaggerated manga-style effects, floating hearts around character 1, chaotic heart symbols, trembling motion lines around character 2, vibration marks, dramatic comic blush hatching, dynamic speed lines, playful manga visual effects`, tags:["가로 추천"]}
+exaggerated manga-style visual effects, comic speed lines, trembling motion marks around character 2, frantic vibration lines, floating hearts around character 1, chaotic heart symbols, dramatic blush effects, playful comic-style impact marks, expressive manga panel atmosphere, dynamic visual effects, exaggerated comedic reactionss`, tags:["가로 추천"]}
   
 ]
 
