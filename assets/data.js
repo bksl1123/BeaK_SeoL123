@@ -834,7 +834,28 @@ color concentrated selectively in shadow areas and illuminated edges, large port
 character and background sharing exactly the same unfinished painting technique, face, hair, clothing, snow, moon, aurora and sky all depicted through the same sparse sketch-and-paint process
 
 [MOOD & ATMOSPHERE]
-profound solitude, quiet heartbreak, nostalgic longing, the impossible wish to bring the moon to someone who is no longer there, silent winter night, oppressive stillness, fragile hope surrounded by darkness, melancholic visual poetry, ethereal yet deeply lonely`, tags:["가로 추천"]}
+profound solitude, quiet heartbreak, nostalgic longing, the impossible wish to bring the moon to someone who is no longer there, silent winter night, oppressive stillness, fragile hope surrounded by darkness, melancholic visual poetry, ethereal yet deeply lonely`, tags:["가로 추천"]},
+  {id:"prompt-034", title:"으음~.. 맛있다.", description:"캐릭터 1이 핥고 있는 쪽입니다.", category:"prompt", image:"assets/images/PROMPT34.png", text:`[CHARACTER APPEARANCE]
+[CHARACTER 1]
+(Insert character 1 appearance here)
+
+[CHARACTER 2]
+(Insert character 2 appearance here)
+
+[COMPOSITION & POSE]
+extreme close-up, tightly framed upper body shot, very close high-angle overhead perspective, camera looking down at both characters, character 1 holding the tiny character 2 in one hand, character 2 small enough to fit in the palm, extreme size difference, character 1 tilting their face upward toward the camera, character 1 extending their own tongue and pressing it against character 2's body, tongue clearly belonging to character 1, character 2 desperately pushing character 1's tongue away with both hands, trembling body, defensive posture, thick saliva dripping from character 1's tongue, long saliva strands and droplets, character 2's white shirt visibly damp
+
+[EXPRESSION]
+character 1 looking upward with crazed heart-shaped pupils, obsessive unhinged gaze, manic grin, heavily flushed cheeks with dense diagonal blush hatching, character 2 intensely flushed bright red, frightened and overwhelmed expression, tightly closed mouth, wide trembling eyes
+
+[OUTFIT]
+character 1 wearing a simple black shirt, character 2 wearing a simple white shirt
+
+[BACKGROUND]
+plain pure white background
+
+[MOOD & STYLE]
+exaggerated manga-style effects, floating hearts around character 1, chaotic heart symbols, trembling motion lines around character 2, vibration marks, dramatic comic blush hatching, dynamic speed lines, playful manga visual effects`, tags:["가로 추천"]}
   
 ]
 
